@@ -1,0 +1,23 @@
+\begin{table}[h]
+\centering
+\caption{Parameter efficiency analysis. Our model achieves the best trade-off 
+between performance and model size.}
+\label{tab:efficiency}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Model} & \textbf{R@1} & \textbf{Parameters (M)} & \textbf{Efficiency (R@1/M)} \\
+\midrule
+\textbf{Our Best Model} & \textbf{0.0667} & \textbf{2.3} & \textbf{0.0288} \\
+Baseline [1] & 0.0400 & 1.0 & 0.0400 \\
+CLAP-style & 0.0533 & 0.7 & 0.0761 \\
+Simple Baseline & 0.0400 & 4.8 & 0.0083 \\
+Baseline & 0.0133 & 1.7 & 0.0080 \\
+No Spec Aug & 0.0133 & 2.3 & 0.0058 \\
+No Dropout & 0.0133 & 2.3 & 0.0058 \\
+Smaller Model & 0.0133 & 1.7 & 0.0080 \\
+Larger Model & 0.0133 & 3.2 & 0.0042 \\
+No Projection & 0.0133 & 2.3 & 0.0059 \\
+Fixed Temperature & 0.0133 & 2.3 & 0.0058 \\
+\bottomrule
+\end{tabular}
+\end{table}

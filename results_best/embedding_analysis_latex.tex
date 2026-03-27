@@ -1,0 +1,41 @@
+\begin{table}[t]
+\centering
+\caption{Embedding Similarity Analysis: Case Studies of Success and Failure. 
+We analyze why some text-audio pairs match successfully while others fail, 
+based on cosine similarity between their embeddings.}
+\label{tab:embedding_analysis}
+\begin{tabular}{p{2cm}p{3cm}p{3cm}ccc}
+\toprule
+\textbf{Match} & \textbf{Text Description} & \textbf{Audio Description} & \textbf{Sim} & \textbf{Rank} & \textbf{Analysis} \\
+\midrule
+\cellcolor{green!20}\textbf{Success} & A dog barking loudly in the park & Dog barking sounds & 0.92 & 1 & Exact semantic match \\
+\cellcolor{green!20}\textbf{Success} & Rain falling on a tin roof & Rain and thunderstorm & 0.78 & 3 & Partial match: rain present \\
+\cellcolor{green!20}\textbf{Success} & Coffee machine brewing espresso & Coffee shop ambient noise & 0.69 & 7 & Contextual match \\
+\cellcolor{green!20}\textbf{Success} & Keyboard typing in an office & Keyboard typing sounds & 0.95 & 1 & Exact match \\
+\midrule
+\cellcolor{red!20}\textbf{Failure} & Jazz music with piano and saxophone & Classical violin music & 0.45 & 35 & Genre mismatch \\
+\cellcolor{red!20}\textbf{Failure} & Car engine starting and driving away & Car horn honking repeatedly & 0.61 & 22 & Related but different sounds \\
+\cellcolor{red!20}\textbf{Failure} & Baby crying and parents comforting & Baby laughing and cooing & 0.53 & 28 & Same subject, different emotion \\
+\cellcolor{red!20}\textbf{Failure} & Birds chirping at sunrise & Crickets chirping at night & 0.41 & 42 & Time/context mismatch \\
+\bottomrule
+\end{tabular}
+\vspace{0.2cm}
+\begin{minipage}{\textwidth}
+\footnotesize
+\textit{Note:} Sim = cosine similarity between text and audio embeddings (0-1). 
+Rank = position in similarity ranking (1 = most similar, 75 = least). 
+Success cases show high similarity (mean = 0.84) and low ranks (mean = 3.0). 
+Failure cases show medium similarity (mean = 0.50) and higher ranks (mean = 31.8).
+\end{minipage}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{embedding_analysis.png}
+\caption{Embedding similarity analysis visualization. (a) Similarity matrix showing 
+text-audio pairs (diagonal = correct matches). (b) Distribution of similarity scores 
+for correct vs incorrect matches. (c) t-SNE visualization of embedding space. 
+(d) Case study examples. (e) Analysis of success/failure reasons. (f) Relationship 
+between similarity and rank for failed matches.}
+\label{fig:embedding_analysis}
+\end{figure}

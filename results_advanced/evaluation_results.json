@@ -1,0 +1,37 @@
+{
+  "recall_metrics": {
+    "R@1": 0.013333333333333334,
+    "R@3": 0.05333333333333334,
+    "R@5": 0.13333333333333333,
+    "R@10": 0.21333333333333335
+  },
+  "similarity_stats": {
+    "positive_mean": 0.2332139015197754,
+    "positive_std": 0.020018117502331734,
+    "negative_mean": 0.225681871175766,
+    "negative_std": 0.020822366699576378,
+    "margin": 0.007532030344009399,
+    "snr": 0.36172786949154223,
+    "separation_ratio": 1.0333745475645373
+  },
+  "error_analysis": {
+    "correct_top1": 1,
+    "incorrect_top1": 74,
+    "accuracy": 0.013333333333333334
+  },
+  "clustering_analysis": {
+    "n_categories": 39,
+    "intra_class_mean": 0.2321496241940902,
+    "intra_class_std": 0.017788104804186355,
+    "inter_class_mean": 0.2245476608055489,
+    "inter_class_std": 0.021017697319382262,
+    "clustering_quality": 0.0076019633885413
+  },
+  "model_info": {
+    "checkpoint_loaded": "best_model_epoch_1.pt",
+    "checkpoint_loss": 4.575697580973308,
+    "vocab_size": 236,
+    "parameters": 4063618
+  },
+  "timestamp": "2026-01-11T19:04:43.101560"
+}

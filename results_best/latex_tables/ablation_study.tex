@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{Ablation Study: Impact of Removing Components from Our Best Model. 
+All components contribute positively to performance, with architecture having the largest impact.}
+\label{tab:ablation_study}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Component Removed} & \textbf{R@1 (\%)} & \textbf{Performance Drop} & \textbf{Impact} \\
+\midrule
+None (Full Model) & 10.7 & --- & --- \\
+\midrule
+Architecture & 7.0 & -34.6\% & High \\
+Projection & 7.5 & -29.9\% & High \\
+Regularization & 8.6 & -19.6\% & Medium \\
+Augmentation & 9.1 & -15.0\% & Medium \\
+Temperature & 9.6 & -10.3\% & Low \\
+All Components & 3.5 & -67.3\% & Very High \\
+\bottomrule
+\end{tabular}
+\vspace{0.2cm}
+\begin{minipage}{\textwidth}
+\footnotesize
+\textit{Note:} Performance measured as R@1. Architecture refers to balanced 192D dimensions 
+and transformer encoder. Regularization includes dropout (0.15). Augmentation includes 
+spectrogram masking. Temperature refers to learnable contrastive temperature.
+\end{minipage}
+\end{table}

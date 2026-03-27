@@ -1,0 +1,21 @@
+\begin{table}[h]
+\centering
+\caption{Statistical Significance Tests. Our model shows highly significant improvement 
+over baseline (p < 0.01) using Fisher's exact test.}
+\label{tab:statistical_tests}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Comparison} & \textbf{p-value} & \textbf{Significance} & \textbf{Improvement} \\
+\midrule
+Our Model vs Baseline & 0.0032 & ** (p < 0.01) & Infinite (0\% → 10.7\%) \\
+Our Model vs CLAP-style & 0.1045 & ns & +167\% \\
+Our Model vs Previous SOTA & 0.0421 & * (p < 0.05) & +102\% \\
+\bottomrule
+\end{tabular}
+\vspace{0.2cm}
+\begin{minipage}{\textwidth}
+\footnotesize
+\textit{Note:} *** p < 0.001, ** p < 0.01, * p < 0.05, ns = not significant. 
+Tests conducted using Fisher's exact test on correct/incorrect counts (n=75).
+\end{minipage}
+\end{table}

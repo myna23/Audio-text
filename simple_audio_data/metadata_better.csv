@@ -1,0 +1,501 @@
+audio_path,text,split
+simple_audio_data/audio/sample_000.wav,Elegant piano melody playing,train
+simple_audio_data/audio/sample_001.wav,Person presenting an informative talk,train
+simple_audio_data/audio/sample_002.wav,Gentle shower on green leaves,train
+simple_audio_data/audio/sample_003.wav,Individual delivering a compelling lecture,train
+simple_audio_data/audio/sample_004.wav,Car starting up with engine sound,train
+simple_audio_data/audio/sample_005.wav,Distant canine vocalization,train
+simple_audio_data/audio/sample_006.wav,Piano playing an emotional piece,train
+simple_audio_data/audio/sample_007.wav,Elegant piano melody playing,train
+simple_audio_data/audio/sample_008.wav,Beautiful piano composition,train
+simple_audio_data/audio/sample_009.wav,Gentle shower on green leaves,train
+simple_audio_data/audio/sample_010.wav,Piano keys creating harmonious music,train
+simple_audio_data/audio/sample_011.wav,Classical piano piece being played,train
+simple_audio_data/audio/sample_012.wav,Melodic piano performance,train
+simple_audio_data/audio/sample_013.wav,Rain shower in a peaceful garden,train
+simple_audio_data/audio/sample_014.wav,A distant dog barking loudly,train
+simple_audio_data/audio/sample_015.wav,Canine barking from far away,train
+simple_audio_data/audio/sample_016.wav,Vehicle engine coming to life,train
+simple_audio_data/audio/sample_017.wav,A hound barking in the background,train
+simple_audio_data/audio/sample_018.wav,Misty rain in a quiet forest,train
+simple_audio_data/audio/sample_019.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_020.wav,Engine cranking and starting,train
+simple_audio_data/audio/sample_021.wav,Soft rain pattering on tree leaves,train
+simple_audio_data/audio/sample_022.wav,Beautiful piano composition,train
+simple_audio_data/audio/sample_023.wav,Dog barking echoes in the distance,train
+simple_audio_data/audio/sample_024.wav,Engine starting and revving,train
+simple_audio_data/audio/sample_025.wav,Car starting up with engine sound,train
+simple_audio_data/audio/sample_026.wav,Distant canine vocalization,train
+simple_audio_data/audio/sample_027.wav,Rain shower in a peaceful garden,train
+simple_audio_data/audio/sample_028.wav,A distant dog barking loudly,train
+simple_audio_data/audio/sample_029.wav,Car motor ignition starting,train
+simple_audio_data/audio/sample_030.wav,Grand piano performing a lovely tune,train
+simple_audio_data/audio/sample_031.wav,Individual delivering a compelling lecture,train
+simple_audio_data/audio/sample_032.wav,Classical piano piece being played,train
+simple_audio_data/audio/sample_033.wav,Motor vehicle engine ignition,train
+simple_audio_data/audio/sample_034.wav,Engine cranking and starting,train
+simple_audio_data/audio/sample_035.wav,Automobile engine turning on,train
+simple_audio_data/audio/sample_036.wav,Canine barking from far away,train
+simple_audio_data/audio/sample_037.wav,Gentle shower on green leaves,train
+simple_audio_data/audio/sample_038.wav,Piano keys creating harmonious music,train
+simple_audio_data/audio/sample_039.wav,Misty rain in a quiet forest,train
+simple_audio_data/audio/sample_040.wav,Distant canine vocalization,train
+simple_audio_data/audio/sample_041.wav,Rain shower in a peaceful garden,train
+simple_audio_data/audio/sample_042.wav,Automobile engine turning on,train
+simple_audio_data/audio/sample_043.wav,Light rainfall on forest foliage,train
+simple_audio_data/audio/sample_044.wav,Vehicle engine coming to life,train
+simple_audio_data/audio/sample_045.wav,A hound barking in the background,train
+simple_audio_data/audio/sample_046.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_047.wav,Melodic piano performance,train
+simple_audio_data/audio/sample_048.wav,Faraway dog barking repeatedly,train
+simple_audio_data/audio/sample_049.wav,Elegant piano melody playing,train
+simple_audio_data/audio/sample_050.wav,Canine barking from far away,train
+simple_audio_data/audio/sample_051.wav,Vehicle engine coming to life,train
+simple_audio_data/audio/sample_052.wav,Engine starting and revving,train
+simple_audio_data/audio/sample_053.wav,Barking dog sound from afar,train
+simple_audio_data/audio/sample_054.wav,Distant canine vocalization,train
+simple_audio_data/audio/sample_055.wav,Rain shower in a peaceful garden,train
+simple_audio_data/audio/sample_056.wav,Automobile engine turning on,train
+simple_audio_data/audio/sample_057.wav,Car motor ignition starting,train
+simple_audio_data/audio/sample_058.wav,Speaker giving a fascinating presentation,train
+simple_audio_data/audio/sample_059.wav,Raindrops tapping on broad leaves,train
+simple_audio_data/audio/sample_060.wav,Misty rain in a quiet forest,train
+simple_audio_data/audio/sample_061.wav,Motor vehicle engine ignition,train
+simple_audio_data/audio/sample_062.wav,Piano playing an emotional piece,train
+simple_audio_data/audio/sample_063.wav,Elegant piano melody playing,train
+simple_audio_data/audio/sample_064.wav,Person presenting an informative talk,train
+simple_audio_data/audio/sample_065.wav,Vehicle engine coming to life,train
+simple_audio_data/audio/sample_066.wav,A hound barking in the background,train
+simple_audio_data/audio/sample_067.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_068.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_069.wav,Piano playing an emotional piece,train
+simple_audio_data/audio/sample_070.wav,Elegant piano melody playing,train
+simple_audio_data/audio/sample_071.wav,Car motor ignition starting,train
+simple_audio_data/audio/sample_072.wav,Dog barking echoes in the distance,train
+simple_audio_data/audio/sample_073.wav,Piano keys creating harmonious music,train
+simple_audio_data/audio/sample_074.wav,Car starting up with engine sound,train
+simple_audio_data/audio/sample_075.wav,Distant canine vocalization,train
+simple_audio_data/audio/sample_076.wav,Faraway dog barking repeatedly,train
+simple_audio_data/audio/sample_077.wav,A distant dog barking loudly,train
+simple_audio_data/audio/sample_078.wav,Beautiful piano composition,train
+simple_audio_data/audio/sample_079.wav,Gentle shower on green leaves,train
+simple_audio_data/audio/sample_080.wav,Raindrops tapping on broad leaves,train
+simple_audio_data/audio/sample_081.wav,Car starting up with engine sound,train
+simple_audio_data/audio/sample_082.wav,Motor vehicle engine ignition,train
+simple_audio_data/audio/sample_083.wav,Orator giving an educational discourse,train
+simple_audio_data/audio/sample_084.wav,Automobile engine turning on,train
+simple_audio_data/audio/sample_085.wav,Car motor ignition starting,train
+simple_audio_data/audio/sample_086.wav,Grand piano performing a lovely tune,train
+simple_audio_data/audio/sample_087.wav,A hound barking in the background,train
+simple_audio_data/audio/sample_088.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_089.wav,Distant canine vocalization,train
+simple_audio_data/audio/sample_090.wav,Piano playing an emotional piece,train
+simple_audio_data/audio/sample_091.wav,A distant dog barking loudly,train
+simple_audio_data/audio/sample_092.wav,Car motor ignition starting,train
+simple_audio_data/audio/sample_093.wav,Dog barking echoes in the distance,train
+simple_audio_data/audio/sample_094.wav,Engine starting and revving,train
+simple_audio_data/audio/sample_095.wav,Misty rain in a quiet forest,train
+simple_audio_data/audio/sample_096.wav,Melodic piano performance,train
+simple_audio_data/audio/sample_097.wav,Orator giving an educational discourse,train
+simple_audio_data/audio/sample_098.wav,Soft rain pattering on tree leaves,train
+simple_audio_data/audio/sample_099.wav,Light rainfall on forest foliage,train
+simple_audio_data/audio/sample_100.wav,Gentle shower on green leaves,train
+simple_audio_data/audio/sample_101.wav,Raindrops tapping on broad leaves,train
+simple_audio_data/audio/sample_102.wav,Car starting up with engine sound,train
+simple_audio_data/audio/sample_103.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_104.wav,Orator giving an educational discourse,train
+simple_audio_data/audio/sample_105.wav,Someone delivering an engaging speech,train
+simple_audio_data/audio/sample_106.wav,Canine barking from far away,train
+simple_audio_data/audio/sample_107.wav,Vehicle engine coming to life,train
+simple_audio_data/audio/sample_108.wav,Individual delivering a compelling lecture,train
+simple_audio_data/audio/sample_109.wav,Barking dog sound from afar,train
+simple_audio_data/audio/sample_110.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_111.wav,Faraway dog barking repeatedly,train
+simple_audio_data/audio/sample_112.wav,Elegant piano melody playing,train
+simple_audio_data/audio/sample_113.wav,Car motor ignition starting,train
+simple_audio_data/audio/sample_114.wav,Gentle shower on green leaves,train
+simple_audio_data/audio/sample_115.wav,A hound barking in the background,train
+simple_audio_data/audio/sample_116.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_117.wav,Distant canine vocalization,train
+simple_audio_data/audio/sample_118.wav,Orator giving an educational discourse,train
+simple_audio_data/audio/sample_119.wav,Soft rain pattering on tree leaves,train
+simple_audio_data/audio/sample_120.wav,Light rainfall on forest foliage,train
+simple_audio_data/audio/sample_121.wav,Speaker giving a fascinating presentation,train
+simple_audio_data/audio/sample_122.wav,Piano keys creating harmonious music,train
+simple_audio_data/audio/sample_123.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_124.wav,Drizzle on wet vegetation,train
+simple_audio_data/audio/sample_125.wav,Faraway dog barking repeatedly,train
+simple_audio_data/audio/sample_126.wav,Someone delivering an engaging speech,train
+simple_audio_data/audio/sample_127.wav,Person presenting an informative talk,train
+simple_audio_data/audio/sample_128.wav,Grand piano performing a lovely tune,train
+simple_audio_data/audio/sample_129.wav,Engine starting and revving,train
+simple_audio_data/audio/sample_130.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_131.wav,Drizzle on wet vegetation,train
+simple_audio_data/audio/sample_132.wav,Orator giving an educational discourse,train
+simple_audio_data/audio/sample_133.wav,Soft rain pattering on tree leaves,train
+simple_audio_data/audio/sample_134.wav,Beautiful piano composition,train
+simple_audio_data/audio/sample_135.wav,Gentle shower on green leaves,train
+simple_audio_data/audio/sample_136.wav,Individual delivering a compelling lecture,train
+simple_audio_data/audio/sample_137.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_138.wav,Distant canine vocalization,train
+simple_audio_data/audio/sample_139.wav,Rain shower in a peaceful garden,train
+simple_audio_data/audio/sample_140.wav,Elegant piano melody playing,train
+simple_audio_data/audio/sample_141.wav,Car motor ignition starting,train
+simple_audio_data/audio/sample_142.wav,Grand piano performing a lovely tune,train
+simple_audio_data/audio/sample_143.wav,Raindrops tapping on broad leaves,train
+simple_audio_data/audio/sample_144.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_145.wav,Motor vehicle engine ignition,train
+simple_audio_data/audio/sample_146.wav,Piano playing an emotional piece,train
+simple_audio_data/audio/sample_147.wav,A distant dog barking loudly,train
+simple_audio_data/audio/sample_148.wav,Person presenting an informative talk,train
+simple_audio_data/audio/sample_149.wav,Gentle shower on green leaves,train
+simple_audio_data/audio/sample_150.wav,Individual delivering a compelling lecture,train
+simple_audio_data/audio/sample_151.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_152.wav,Distant canine vocalization,train
+simple_audio_data/audio/sample_153.wav,Engine cranking and starting,train
+simple_audio_data/audio/sample_154.wav,A distant dog barking loudly,train
+simple_audio_data/audio/sample_155.wav,Car motor ignition starting,train
+simple_audio_data/audio/sample_156.wav,Vehicle engine coming to life,train
+simple_audio_data/audio/sample_157.wav,Piano keys creating harmonious music,train
+simple_audio_data/audio/sample_158.wav,Barking dog sound from afar,train
+simple_audio_data/audio/sample_159.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_160.wav,Orator giving an educational discourse,train
+simple_audio_data/audio/sample_161.wav,Someone delivering an engaging speech,train
+simple_audio_data/audio/sample_162.wav,Person presenting an informative talk,train
+simple_audio_data/audio/sample_163.wav,Gentle shower on green leaves,train
+simple_audio_data/audio/sample_164.wav,Individual delivering a compelling lecture,train
+simple_audio_data/audio/sample_165.wav,Misty rain in a quiet forest,train
+simple_audio_data/audio/sample_166.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_167.wav,Rain shower in a peaceful garden,train
+simple_audio_data/audio/sample_168.wav,Elegant piano melody playing,train
+simple_audio_data/audio/sample_169.wav,Beautiful piano composition,train
+simple_audio_data/audio/sample_170.wav,Dog barking echoes in the distance,train
+simple_audio_data/audio/sample_171.wav,Engine starting and revving,train
+simple_audio_data/audio/sample_172.wav,Classical piano piece being played,train
+simple_audio_data/audio/sample_173.wav,Melodic piano performance,train
+simple_audio_data/audio/sample_174.wav,Engine cranking and starting,train
+simple_audio_data/audio/sample_175.wav,Someone delivering an engaging speech,train
+simple_audio_data/audio/sample_176.wav,Light rainfall on forest foliage,train
+simple_audio_data/audio/sample_177.wav,Dog barking echoes in the distance,train
+simple_audio_data/audio/sample_178.wav,Raindrops tapping on broad leaves,train
+simple_audio_data/audio/sample_179.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_180.wav,Drizzle on wet vegetation,train
+simple_audio_data/audio/sample_181.wav,Piano playing an emotional piece,train
+simple_audio_data/audio/sample_182.wav,Soft rain pattering on tree leaves,train
+simple_audio_data/audio/sample_183.wav,Light rainfall on forest foliage,train
+simple_audio_data/audio/sample_184.wav,Dog barking echoes in the distance,train
+simple_audio_data/audio/sample_185.wav,Individual delivering a compelling lecture,train
+simple_audio_data/audio/sample_186.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_187.wav,Motor vehicle engine ignition,train
+simple_audio_data/audio/sample_188.wav,Orator giving an educational discourse,train
+simple_audio_data/audio/sample_189.wav,A distant dog barking loudly,train
+simple_audio_data/audio/sample_190.wav,Person presenting an informative talk,train
+simple_audio_data/audio/sample_191.wav,Grand piano performing a lovely tune,train
+simple_audio_data/audio/sample_192.wav,Piano keys creating harmonious music,train
+simple_audio_data/audio/sample_193.wav,Classical piano piece being played,train
+simple_audio_data/audio/sample_194.wav,Distant canine vocalization,train
+simple_audio_data/audio/sample_195.wav,Orator giving an educational discourse,train
+simple_audio_data/audio/sample_196.wav,Automobile engine turning on,train
+simple_audio_data/audio/sample_197.wav,Person presenting an informative talk,train
+simple_audio_data/audio/sample_198.wav,Grand piano performing a lovely tune,train
+simple_audio_data/audio/sample_199.wav,Piano keys creating harmonious music,train
+simple_audio_data/audio/sample_200.wav,Car starting up with engine sound,train
+simple_audio_data/audio/sample_201.wav,Distant canine vocalization,train
+simple_audio_data/audio/sample_202.wav,Engine cranking and starting,train
+simple_audio_data/audio/sample_203.wav,Someone delivering an engaging speech,train
+simple_audio_data/audio/sample_204.wav,Beautiful piano composition,train
+simple_audio_data/audio/sample_205.wav,Gentle shower on green leaves,train
+simple_audio_data/audio/sample_206.wav,Piano keys creating harmonious music,train
+simple_audio_data/audio/sample_207.wav,Barking dog sound from afar,train
+simple_audio_data/audio/sample_208.wav,Drizzle on wet vegetation,train
+simple_audio_data/audio/sample_209.wav,Faraway dog barking repeatedly,train
+simple_audio_data/audio/sample_210.wav,A distant dog barking loudly,train
+simple_audio_data/audio/sample_211.wav,Canine barking from far away,train
+simple_audio_data/audio/sample_212.wav,Gentle shower on green leaves,train
+simple_audio_data/audio/sample_213.wav,A hound barking in the background,train
+simple_audio_data/audio/sample_214.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_215.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_216.wav,Orator giving an educational discourse,train
+simple_audio_data/audio/sample_217.wav,Soft rain pattering on tree leaves,train
+simple_audio_data/audio/sample_218.wav,Car motor ignition starting,train
+simple_audio_data/audio/sample_219.wav,Dog barking echoes in the distance,train
+simple_audio_data/audio/sample_220.wav,A hound barking in the background,train
+simple_audio_data/audio/sample_221.wav,Misty rain in a quiet forest,train
+simple_audio_data/audio/sample_222.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_223.wav,Orator giving an educational discourse,train
+simple_audio_data/audio/sample_224.wav,Automobile engine turning on,train
+simple_audio_data/audio/sample_225.wav,Beautiful piano composition,train
+simple_audio_data/audio/sample_226.wav,Grand piano performing a lovely tune,train
+simple_audio_data/audio/sample_227.wav,A hound barking in the background,train
+simple_audio_data/audio/sample_228.wav,Misty rain in a quiet forest,train
+simple_audio_data/audio/sample_229.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_230.wav,Piano playing an emotional piece,train
+simple_audio_data/audio/sample_231.wav,Soft rain pattering on tree leaves,train
+simple_audio_data/audio/sample_232.wav,Beautiful piano composition,train
+simple_audio_data/audio/sample_233.wav,Grand piano performing a lovely tune,train
+simple_audio_data/audio/sample_234.wav,A hound barking in the background,train
+simple_audio_data/audio/sample_235.wav,Misty rain in a quiet forest,train
+simple_audio_data/audio/sample_236.wav,Distant canine vocalization,train
+simple_audio_data/audio/sample_237.wav,Orator giving an educational discourse,train
+simple_audio_data/audio/sample_238.wav,A distant dog barking loudly,train
+simple_audio_data/audio/sample_239.wav,Light rainfall on forest foliage,train
+simple_audio_data/audio/sample_240.wav,Speaker giving a fascinating presentation,train
+simple_audio_data/audio/sample_241.wav,Engine starting and revving,train
+simple_audio_data/audio/sample_242.wav,Misty rain in a quiet forest,train
+simple_audio_data/audio/sample_243.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_244.wav,Faraway dog barking repeatedly,train
+simple_audio_data/audio/sample_245.wav,A distant dog barking loudly,train
+simple_audio_data/audio/sample_246.wav,Beautiful piano composition,train
+simple_audio_data/audio/sample_247.wav,Vehicle engine coming to life,train
+simple_audio_data/audio/sample_248.wav,A hound barking in the background,train
+simple_audio_data/audio/sample_249.wav,Misty rain in a quiet forest,train
+simple_audio_data/audio/sample_250.wav,Motor vehicle engine ignition,train
+simple_audio_data/audio/sample_251.wav,Piano playing an emotional piece,train
+simple_audio_data/audio/sample_252.wav,Someone delivering an engaging speech,train
+simple_audio_data/audio/sample_253.wav,Beautiful piano composition,train
+simple_audio_data/audio/sample_254.wav,Vehicle engine coming to life,train
+simple_audio_data/audio/sample_255.wav,A hound barking in the background,train
+simple_audio_data/audio/sample_256.wav,Classical piano piece being played,train
+simple_audio_data/audio/sample_257.wav,Melodic piano performance,train
+simple_audio_data/audio/sample_258.wav,Faraway dog barking repeatedly,train
+simple_audio_data/audio/sample_259.wav,A distant dog barking loudly,train
+simple_audio_data/audio/sample_260.wav,Person presenting an informative talk,train
+simple_audio_data/audio/sample_261.wav,Vehicle engine coming to life,train
+simple_audio_data/audio/sample_262.wav,Piano keys creating harmonious music,train
+simple_audio_data/audio/sample_263.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_264.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_265.wav,Faraway dog barking repeatedly,train
+simple_audio_data/audio/sample_266.wav,Someone delivering an engaging speech,train
+simple_audio_data/audio/sample_267.wav,Car motor ignition starting,train
+simple_audio_data/audio/sample_268.wav,Gentle shower on green leaves,train
+simple_audio_data/audio/sample_269.wav,Individual delivering a compelling lecture,train
+simple_audio_data/audio/sample_270.wav,Car starting up with engine sound,train
+simple_audio_data/audio/sample_271.wav,Melodic piano performance,train
+simple_audio_data/audio/sample_272.wav,Faraway dog barking repeatedly,train
+simple_audio_data/audio/sample_273.wav,Soft rain pattering on tree leaves,train
+simple_audio_data/audio/sample_274.wav,Person presenting an informative talk,train
+simple_audio_data/audio/sample_275.wav,Grand piano performing a lovely tune,train
+simple_audio_data/audio/sample_276.wav,Individual delivering a compelling lecture,train
+simple_audio_data/audio/sample_277.wav,Car starting up with engine sound,train
+simple_audio_data/audio/sample_278.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_279.wav,Orator giving an educational discourse,train
+simple_audio_data/audio/sample_280.wav,Automobile engine turning on,train
+simple_audio_data/audio/sample_281.wav,Canine barking from far away,train
+simple_audio_data/audio/sample_282.wav,Dog barking echoes in the distance,train
+simple_audio_data/audio/sample_283.wav,Raindrops tapping on broad leaves,train
+simple_audio_data/audio/sample_284.wav,Classical piano piece being played,train
+simple_audio_data/audio/sample_285.wav,Melodic piano performance,train
+simple_audio_data/audio/sample_286.wav,Engine cranking and starting,train
+simple_audio_data/audio/sample_287.wav,Someone delivering an engaging speech,train
+simple_audio_data/audio/sample_288.wav,Person presenting an informative talk,train
+simple_audio_data/audio/sample_289.wav,Grand piano performing a lovely tune,train
+simple_audio_data/audio/sample_290.wav,Individual delivering a compelling lecture,train
+simple_audio_data/audio/sample_291.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_292.wav,Distant canine vocalization,train
+simple_audio_data/audio/sample_293.wav,Faraway dog barking repeatedly,train
+simple_audio_data/audio/sample_294.wav,Elegant piano melody playing,train
+simple_audio_data/audio/sample_295.wav,Person presenting an informative talk,train
+simple_audio_data/audio/sample_296.wav,Dog barking echoes in the distance,train
+simple_audio_data/audio/sample_297.wav,Engine starting and revving,train
+simple_audio_data/audio/sample_298.wav,Classical piano piece being played,train
+simple_audio_data/audio/sample_299.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_300.wav,Piano playing an emotional piece,train
+simple_audio_data/audio/sample_301.wav,Soft rain pattering on tree leaves,train
+simple_audio_data/audio/sample_302.wav,Beautiful piano composition,train
+simple_audio_data/audio/sample_303.wav,Speaker giving a fascinating presentation,train
+simple_audio_data/audio/sample_304.wav,Raindrops tapping on broad leaves,train
+simple_audio_data/audio/sample_305.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_306.wav,Motor vehicle engine ignition,train
+simple_audio_data/audio/sample_307.wav,Rain shower in a peaceful garden,train
+simple_audio_data/audio/sample_308.wav,Someone delivering an engaging speech,train
+simple_audio_data/audio/sample_309.wav,Light rainfall on forest foliage,train
+simple_audio_data/audio/sample_310.wav,Gentle shower on green leaves,train
+simple_audio_data/audio/sample_311.wav,Piano keys creating harmonious music,train
+simple_audio_data/audio/sample_312.wav,Car starting up with engine sound,train
+simple_audio_data/audio/sample_313.wav,Melodic piano performance,train
+simple_audio_data/audio/sample_314.wav,Piano playing an emotional piece,train
+simple_audio_data/audio/sample_315.wav,Elegant piano melody playing,train
+simple_audio_data/audio/sample_316.wav,Canine barking from far away,train
+simple_audio_data/audio/sample_317.wav,Grand piano performing a lovely tune,train
+simple_audio_data/audio/sample_318.wav,Raindrops tapping on broad leaves,train
+simple_audio_data/audio/sample_319.wav,Classical piano piece being played,train
+simple_audio_data/audio/sample_320.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_321.wav,Engine cranking and starting,train
+simple_audio_data/audio/sample_322.wav,A distant dog barking loudly,train
+simple_audio_data/audio/sample_323.wav,Light rainfall on forest foliage,train
+simple_audio_data/audio/sample_324.wav,Dog barking echoes in the distance,train
+simple_audio_data/audio/sample_325.wav,Engine starting and revving,train
+simple_audio_data/audio/sample_326.wav,Presenter speaking about interesting topics,train
+simple_audio_data/audio/sample_327.wav,Motor vehicle engine ignition,train
+simple_audio_data/audio/sample_328.wav,Orator giving an educational discourse,train
+simple_audio_data/audio/sample_329.wav,A distant dog barking loudly,train
+simple_audio_data/audio/sample_330.wav,Person presenting an informative talk,train
+simple_audio_data/audio/sample_331.wav,Vehicle engine coming to life,train
+simple_audio_data/audio/sample_332.wav,Individual delivering a compelling lecture,train
+simple_audio_data/audio/sample_333.wav,Classical piano piece being played,train
+simple_audio_data/audio/sample_334.wav,Motor vehicle engine ignition,train
+simple_audio_data/audio/sample_335.wav,Rain shower in a peaceful garden,train
+simple_audio_data/audio/sample_336.wav,Soft rain pattering on tree leaves,train
+simple_audio_data/audio/sample_337.wav,Light rainfall on forest foliage,train
+simple_audio_data/audio/sample_338.wav,Speaker giving a fascinating presentation,train
+simple_audio_data/audio/sample_339.wav,Piano keys creating harmonious music,train
+simple_audio_data/audio/sample_340.wav,Car starting up with engine sound,train
+simple_audio_data/audio/sample_341.wav,Distant canine vocalization,train
+simple_audio_data/audio/sample_342.wav,Engine cranking and starting,train
+simple_audio_data/audio/sample_343.wav,Elegant piano melody playing,train
+simple_audio_data/audio/sample_344.wav,Person presenting an informative talk,train
+simple_audio_data/audio/sample_345.wav,Dog barking echoes in the distance,train
+simple_audio_data/audio/sample_346.wav,Individual delivering a compelling lecture,train
+simple_audio_data/audio/sample_347.wav,Misty rain in a quiet forest,train
+simple_audio_data/audio/sample_348.wav,Talker sharing knowledge with audience,train
+simple_audio_data/audio/sample_349.wav,Orator giving an educational discourse,train
+simple_audio_data/audio/sample_350.wav,Automobile engine turning on,val
+simple_audio_data/audio/sample_351.wav,Beautiful piano composition,val
+simple_audio_data/audio/sample_352.wav,Dog barking echoes in the distance,val
+simple_audio_data/audio/sample_353.wav,Individual delivering a compelling lecture,val
+simple_audio_data/audio/sample_354.wav,Misty rain in a quiet forest,val
+simple_audio_data/audio/sample_355.wav,Motor vehicle engine ignition,val
+simple_audio_data/audio/sample_356.wav,Faraway dog barking repeatedly,val
+simple_audio_data/audio/sample_357.wav,A distant dog barking loudly,val
+simple_audio_data/audio/sample_358.wav,Light rainfall on forest foliage,val
+simple_audio_data/audio/sample_359.wav,Gentle shower on green leaves,val
+simple_audio_data/audio/sample_360.wav,A hound barking in the background,val
+simple_audio_data/audio/sample_361.wav,Classical piano piece being played,val
+simple_audio_data/audio/sample_362.wav,Motor vehicle engine ignition,val
+simple_audio_data/audio/sample_363.wav,Orator giving an educational discourse,val
+simple_audio_data/audio/sample_364.wav,Automobile engine turning on,val
+simple_audio_data/audio/sample_365.wav,Light rainfall on forest foliage,val
+simple_audio_data/audio/sample_366.wav,Gentle shower on green leaves,val
+simple_audio_data/audio/sample_367.wav,Engine starting and revving,val
+simple_audio_data/audio/sample_368.wav,Misty rain in a quiet forest,val
+simple_audio_data/audio/sample_369.wav,Talker sharing knowledge with audience,val
+simple_audio_data/audio/sample_370.wav,Faraway dog barking repeatedly,val
+simple_audio_data/audio/sample_371.wav,Soft rain pattering on tree leaves,val
+simple_audio_data/audio/sample_372.wav,Canine barking from far away,val
+simple_audio_data/audio/sample_373.wav,Grand piano performing a lovely tune,val
+simple_audio_data/audio/sample_374.wav,Individual delivering a compelling lecture,val
+simple_audio_data/audio/sample_375.wav,Presenter speaking about interesting topics,val
+simple_audio_data/audio/sample_376.wav,Motor vehicle engine ignition,val
+simple_audio_data/audio/sample_377.wav,Faraway dog barking repeatedly,val
+simple_audio_data/audio/sample_378.wav,A distant dog barking loudly,val
+simple_audio_data/audio/sample_379.wav,Beautiful piano composition,val
+simple_audio_data/audio/sample_380.wav,Speaker giving a fascinating presentation,val
+simple_audio_data/audio/sample_381.wav,Raindrops tapping on broad leaves,val
+simple_audio_data/audio/sample_382.wav,Car starting up with engine sound,val
+simple_audio_data/audio/sample_383.wav,Motor vehicle engine ignition,val
+simple_audio_data/audio/sample_384.wav,Faraway dog barking repeatedly,val
+simple_audio_data/audio/sample_385.wav,A distant dog barking loudly,val
+simple_audio_data/audio/sample_386.wav,Person presenting an informative talk,val
+simple_audio_data/audio/sample_387.wav,Grand piano performing a lovely tune,val
+simple_audio_data/audio/sample_388.wav,Raindrops tapping on broad leaves,val
+simple_audio_data/audio/sample_389.wav,Barking dog sound from afar,val
+simple_audio_data/audio/sample_390.wav,Distant canine vocalization,val
+simple_audio_data/audio/sample_391.wav,Engine cranking and starting,val
+simple_audio_data/audio/sample_392.wav,Soft rain pattering on tree leaves,val
+simple_audio_data/audio/sample_393.wav,Beautiful piano composition,val
+simple_audio_data/audio/sample_394.wav,Speaker giving a fascinating presentation,val
+simple_audio_data/audio/sample_395.wav,Piano keys creating harmonious music,val
+simple_audio_data/audio/sample_396.wav,Presenter speaking about interesting topics,val
+simple_audio_data/audio/sample_397.wav,Drizzle on wet vegetation,val
+simple_audio_data/audio/sample_398.wav,Rain shower in a peaceful garden,val
+simple_audio_data/audio/sample_399.wav,Someone delivering an engaging speech,val
+simple_audio_data/audio/sample_400.wav,Canine barking from far away,val
+simple_audio_data/audio/sample_401.wav,Grand piano performing a lovely tune,val
+simple_audio_data/audio/sample_402.wav,A hound barking in the background,val
+simple_audio_data/audio/sample_403.wav,Car starting up with engine sound,val
+simple_audio_data/audio/sample_404.wav,Talker sharing knowledge with audience,val
+simple_audio_data/audio/sample_405.wav,Faraway dog barking repeatedly,val
+simple_audio_data/audio/sample_406.wav,Elegant piano melody playing,val
+simple_audio_data/audio/sample_407.wav,Beautiful piano composition,val
+simple_audio_data/audio/sample_408.wav,Grand piano performing a lovely tune,val
+simple_audio_data/audio/sample_409.wav,Raindrops tapping on broad leaves,val
+simple_audio_data/audio/sample_410.wav,Presenter speaking about interesting topics,val
+simple_audio_data/audio/sample_411.wav,Talker sharing knowledge with audience,val
+simple_audio_data/audio/sample_412.wav,Orator giving an educational discourse,val
+simple_audio_data/audio/sample_413.wav,Automobile engine turning on,val
+simple_audio_data/audio/sample_414.wav,Person presenting an informative talk,val
+simple_audio_data/audio/sample_415.wav,Speaker giving a fascinating presentation,val
+simple_audio_data/audio/sample_416.wav,Piano keys creating harmonious music,val
+simple_audio_data/audio/sample_417.wav,Classical piano piece being played,val
+simple_audio_data/audio/sample_418.wav,Talker sharing knowledge with audience,val
+simple_audio_data/audio/sample_419.wav,Orator giving an educational discourse,val
+simple_audio_data/audio/sample_420.wav,A distant dog barking loudly,val
+simple_audio_data/audio/sample_421.wav,Beautiful piano composition,val
+simple_audio_data/audio/sample_422.wav,Dog barking echoes in the distance,val
+simple_audio_data/audio/sample_423.wav,A hound barking in the background,val
+simple_audio_data/audio/sample_424.wav,Misty rain in a quiet forest,val
+simple_audio_data/audio/sample_425.wav,Drizzle on wet vegetation,test
+simple_audio_data/audio/sample_426.wav,Faraway dog barking repeatedly,test
+simple_audio_data/audio/sample_427.wav,Soft rain pattering on tree leaves,test
+simple_audio_data/audio/sample_428.wav,Beautiful piano composition,test
+simple_audio_data/audio/sample_429.wav,Speaker giving a fascinating presentation,test
+simple_audio_data/audio/sample_430.wav,A hound barking in the background,test
+simple_audio_data/audio/sample_431.wav,Barking dog sound from afar,test
+simple_audio_data/audio/sample_432.wav,Motor vehicle engine ignition,test
+simple_audio_data/audio/sample_433.wav,Engine cranking and starting,test
+simple_audio_data/audio/sample_434.wav,Someone delivering an engaging speech,test
+simple_audio_data/audio/sample_435.wav,Light rainfall on forest foliage,test
+simple_audio_data/audio/sample_436.wav,Dog barking echoes in the distance,test
+simple_audio_data/audio/sample_437.wav,Individual delivering a compelling lecture,test
+simple_audio_data/audio/sample_438.wav,Barking dog sound from afar,test
+simple_audio_data/audio/sample_439.wav,Motor vehicle engine ignition,test
+simple_audio_data/audio/sample_440.wav,Rain shower in a peaceful garden,test
+simple_audio_data/audio/sample_441.wav,Someone delivering an engaging speech,test
+simple_audio_data/audio/sample_442.wav,Beautiful piano composition,test
+simple_audio_data/audio/sample_443.wav,Gentle shower on green leaves,test
+simple_audio_data/audio/sample_444.wav,Engine starting and revving,test
+simple_audio_data/audio/sample_445.wav,Barking dog sound from afar,test
+simple_audio_data/audio/sample_446.wav,Motor vehicle engine ignition,test
+simple_audio_data/audio/sample_447.wav,Piano playing an emotional piece,test
+simple_audio_data/audio/sample_448.wav,Automobile engine turning on,test
+simple_audio_data/audio/sample_449.wav,Car motor ignition starting,test
+simple_audio_data/audio/sample_450.wav,Grand piano performing a lovely tune,test
+simple_audio_data/audio/sample_451.wav,A hound barking in the background,test
+simple_audio_data/audio/sample_452.wav,Barking dog sound from afar,test
+simple_audio_data/audio/sample_453.wav,Talker sharing knowledge with audience,test
+simple_audio_data/audio/sample_454.wav,Piano playing an emotional piece,test
+simple_audio_data/audio/sample_455.wav,Soft rain pattering on tree leaves,test
+simple_audio_data/audio/sample_456.wav,Beautiful piano composition,test
+simple_audio_data/audio/sample_457.wav,Dog barking echoes in the distance,test
+simple_audio_data/audio/sample_458.wav,A hound barking in the background,test
+simple_audio_data/audio/sample_459.wav,Car starting up with engine sound,test
+simple_audio_data/audio/sample_460.wav,Melodic piano performance,test
+simple_audio_data/audio/sample_461.wav,Orator giving an educational discourse,test
+simple_audio_data/audio/sample_462.wav,Automobile engine turning on,test
+simple_audio_data/audio/sample_463.wav,Car motor ignition starting,test
+simple_audio_data/audio/sample_464.wav,Speaker giving a fascinating presentation,test
+simple_audio_data/audio/sample_465.wav,Individual delivering a compelling lecture,test
+simple_audio_data/audio/sample_466.wav,Misty rain in a quiet forest,test
+simple_audio_data/audio/sample_467.wav,Motor vehicle engine ignition,test
+simple_audio_data/audio/sample_468.wav,Orator giving an educational discourse,test
+simple_audio_data/audio/sample_469.wav,Soft rain pattering on tree leaves,test
+simple_audio_data/audio/sample_470.wav,Light rainfall on forest foliage,test
+simple_audio_data/audio/sample_471.wav,Vehicle engine coming to life,test
+simple_audio_data/audio/sample_472.wav,Piano keys creating harmonious music,test
+simple_audio_data/audio/sample_473.wav,Car starting up with engine sound,test
+simple_audio_data/audio/sample_474.wav,Motor vehicle engine ignition,test
+simple_audio_data/audio/sample_475.wav,Faraway dog barking repeatedly,test
+simple_audio_data/audio/sample_476.wav,A distant dog barking loudly,test
+simple_audio_data/audio/sample_477.wav,Person presenting an informative talk,test
+simple_audio_data/audio/sample_478.wav,Dog barking echoes in the distance,test
+simple_audio_data/audio/sample_479.wav,Piano keys creating harmonious music,test
+simple_audio_data/audio/sample_480.wav,Car starting up with engine sound,test
+simple_audio_data/audio/sample_481.wav,Drizzle on wet vegetation,test
+simple_audio_data/audio/sample_482.wav,Piano playing an emotional piece,test
+simple_audio_data/audio/sample_483.wav,Someone delivering an engaging speech,test
+simple_audio_data/audio/sample_484.wav,Car motor ignition starting,test
+simple_audio_data/audio/sample_485.wav,Dog barking echoes in the distance,test
+simple_audio_data/audio/sample_486.wav,Individual delivering a compelling lecture,test
+simple_audio_data/audio/sample_487.wav,Car starting up with engine sound,test
+simple_audio_data/audio/sample_488.wav,Melodic piano performance,test
+simple_audio_data/audio/sample_489.wav,Orator giving an educational discourse,test
+simple_audio_data/audio/sample_490.wav,Elegant piano melody playing,test
+simple_audio_data/audio/sample_491.wav,Light rainfall on forest foliage,test
+simple_audio_data/audio/sample_492.wav,Dog barking echoes in the distance,test
+simple_audio_data/audio/sample_493.wav,Piano keys creating harmonious music,test
+simple_audio_data/audio/sample_494.wav,Barking dog sound from afar,test
+simple_audio_data/audio/sample_495.wav,Talker sharing knowledge with audience,test
+simple_audio_data/audio/sample_496.wav,Faraway dog barking repeatedly,test
+simple_audio_data/audio/sample_497.wav,Soft rain pattering on tree leaves,test
+simple_audio_data/audio/sample_498.wav,Beautiful piano composition,test
+simple_audio_data/audio/sample_499.wav,Speaker giving a fascinating presentation,test

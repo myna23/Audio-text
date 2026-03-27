@@ -1,0 +1,34 @@
+{
+  "checkpoint": "best_model_epoch_104.pt",
+  "epoch": 104,
+  "validation_loss": 1.6256874402364094,
+  "recall_metrics": {
+    "R@1": 0.06666666666666667,
+    "R@3": 0.21333333333333335,
+    "R@5": 0.32,
+    "R@10": 0.6666666666666666
+  },
+  "similarity_stats": {
+    "positive_mean": 0.24618634581565857,
+    "positive_std": 0.0019175027264282107,
+    "negative_mean": 0.18628054857254028,
+    "negative_std": 0.04649800434708595,
+    "margin": 0.059905797243118286,
+    "snr": 1.2883520074528232,
+    "separation_ratio": 1.3215891176087562
+  },
+  "error_analysis": {
+    "correct_top1": 5,
+    "incorrect_top1": 70,
+    "accuracy": 0.06666666666666667
+  },
+  "performance_assessment": {
+    "grade": "\ud83d\udd0d NEEDS IMPROVEMENT",
+    "assessment": "Better than baseline but below previous version.",
+    "r1_improvement_vs_baseline": 66.66666666666666,
+    "r1_improvement_vs_previous": -16.666666666666668,
+    "r5_improvement_vs_baseline": 71.3979646491698,
+    "r5_improvement_vs_previous": -7.701182578598212
+  },
+  "timestamp": "2026-01-11T19:37:00.166552"
+}

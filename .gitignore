@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+
+# All checkpoint folders
+checkpoints_with_resume/
+checkpoints_seed_456/
+checkpoints_seed_42/
+checkpoints_seed_123/
+checkpoints_optimized/
+checkpoints_simple/
+checkpoints_improved/
+
+# Datasets
+audio_datasets/
+data/
+
+# Large file types
+*.pt
+*.zip
+*.dylib
+*.png
+
+# Wandb
+wandb/

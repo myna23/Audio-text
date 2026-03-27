@@ -1,0 +1,501 @@
+audio_id,audio_path,text,category,duration,split
+sample_000,simple_audio_data/audio/sample_000.wav,A piano playing beautiful music,music,3.3149590226528938,train
+sample_001,simple_audio_data/audio/sample_001.wav,A person giving an interesting talk,speech,4.358746935340168,train
+sample_002,simple_audio_data/audio/sample_002.wav,Gentle rain falling on leaves,nature,4.392109192076764,train
+sample_003,simple_audio_data/audio/sample_003.wav,A individual delivering an fascinating speech,speech,4.895914252674127,train
+sample_004,simple_audio_data/audio/sample_004.wav,A car engine starting,vehicle,2.213652272743784,train
+sample_005,simple_audio_data/audio/sample_005.wav,A dog barking in the distance,animal,3.619463294178368,train
+sample_006,simple_audio_data/audio/sample_006.wav,A keyboard performing lovely melody,music,3.4717116242268324,train
+sample_007,simple_audio_data/audio/sample_007.wav,A grand piano playing gorgeous tune,music,2.9509909701216364,train
+sample_008,simple_audio_data/audio/sample_008.wav,A piano executing beautiful music,music,3.454140132256466,train
+sample_009,simple_audio_data/audio/sample_009.wav,Soft rainfall dropping on leaves,nature,4.823390844724141,train
+sample_010,simple_audio_data/audio/sample_010.wav,A instrument rendering stunning harmony,music,2.825233304504473,train
+sample_011,simple_audio_data/audio/sample_011.wav,A keyboard performing lovely melody,music,2.4233231277671603,train
+sample_012,simple_audio_data/audio/sample_012.wav,A grand piano playing gorgeous tune,music,3.066236555912742,train
+sample_013,simple_audio_data/audio/sample_013.wav,Light drizzle descending on leaves,nature,4.933749281601137,train
+sample_014,simple_audio_data/audio/sample_014.wav,A canine yelping in the far away,animal,4.213908857391608,train
+sample_015,simple_audio_data/audio/sample_015.wav,A dog barking in the distance,animal,3.876056757655408,train
+sample_016,simple_audio_data/audio/sample_016.wav,A automobile motor beginning,vehicle,2.9481574606431877,train
+sample_017,simple_audio_data/audio/sample_017.wav,A pooch howling in the remote,animal,4.875330738403989,train
+sample_018,simple_audio_data/audio/sample_018.wav,Mild shower falling on leaves,nature,2.4578950786534195,train
+sample_019,simple_audio_data/audio/sample_019.wav,A human giving an interesting talk,speech,2.7682509849306163,train
+sample_020,simple_audio_data/audio/sample_020.wav,A vehicle engine starting,vehicle,2.51137444430362,train
+sample_021,simple_audio_data/audio/sample_021.wav,Gentle rain pattering on leaves,nature,2.013409757499974,train
+sample_022,simple_audio_data/audio/sample_022.wav,A piano executing beautiful music,music,4.502705461500989,train
+sample_023,simple_audio_data/audio/sample_023.wav,A hound woofing in the background,animal,3.958135701210856,train
+sample_024,simple_audio_data/audio/sample_024.wav,A car machine igniting,vehicle,4.835503956855261,train
+sample_025,simple_audio_data/audio/sample_025.wav,A motorcar motor commencing,vehicle,3.938192774464723,train
+sample_026,simple_audio_data/audio/sample_026.wav,A canine yelping in the far away,animal,3.959146466256232,train
+sample_027,simple_audio_data/audio/sample_027.wav,Soft rainfall dropping on leaves,nature,2.2261870089830005,train
+sample_028,simple_audio_data/audio/sample_028.wav,A dog barking in the distance,animal,4.609629010438147,train
+sample_029,simple_audio_data/audio/sample_029.wav,A automobile engine beginning,vehicle,4.229660415636056,train
+sample_030,simple_audio_data/audio/sample_030.wav,A instrument rendering stunning harmony,music,3.810430830159637,train
+sample_031,simple_audio_data/audio/sample_031.wav,A person presenting an engaging presentation,speech,3.921297564586106,train
+sample_032,simple_audio_data/audio/sample_032.wav,A keyboard performing lovely melody,music,4.768275334489744,train
+sample_033,simple_audio_data/audio/sample_033.wav,A vehicle machine starting,vehicle,2.923313449479494,train
+sample_034,simple_audio_data/audio/sample_034.wav,A car motor igniting,vehicle,4.476886935729465,train
+sample_035,simple_audio_data/audio/sample_035.wav,A motorcar engine commencing,vehicle,2.469415733497074,train
+sample_036,simple_audio_data/audio/sample_036.wav,A pooch howling in the remote,animal,2.037254933967404,train
+sample_037,simple_audio_data/audio/sample_037.wav,Light drizzle descending on leaves,nature,4.070718246951516,train
+sample_038,simple_audio_data/audio/sample_038.wav,A grand piano playing gorgeous tune,music,3.815210041057545,train
+sample_039,simple_audio_data/audio/sample_039.wav,Mild shower falling on leaves,nature,4.533573770454449,train
+sample_040,simple_audio_data/audio/sample_040.wav,A hound woofing in the background,animal,2.601312314144376,train
+sample_041,simple_audio_data/audio/sample_041.wav,Gentle rain pattering on leaves,nature,2.4135907141780284,train
+sample_042,simple_audio_data/audio/sample_042.wav,A automobile machine beginning,vehicle,2.770906411457676,train
+sample_043,simple_audio_data/audio/sample_043.wav,Soft rainfall dropping on leaves,nature,4.435435685104503,train
+sample_044,simple_audio_data/audio/sample_044.wav,A vehicle motor starting,vehicle,2.883468222219624,train
+sample_045,simple_audio_data/audio/sample_045.wav,A canine yelping in the far away,animal,2.8301807627280366,train
+sample_046,simple_audio_data/audio/sample_046.wav,A speaker offering an captivating lecture,speech,3.245362242542045,train
+sample_047,simple_audio_data/audio/sample_047.wav,A piano executing beautiful music,music,4.407588112024417,train
+sample_048,simple_audio_data/audio/sample_048.wav,A dog barking in the distance,animal,4.767125222060723,train
+sample_049,simple_audio_data/audio/sample_049.wav,A instrument rendering stunning harmony,music,4.416302959839217,train
+sample_050,simple_audio_data/audio/sample_050.wav,A pooch howling in the remote,animal,3.860430325265001,train
+sample_051,simple_audio_data/audio/sample_051.wav,A car engine igniting,vehicle,2.963580207315744,train
+sample_052,simple_audio_data/audio/sample_052.wav,A motorcar machine commencing,vehicle,2.0622349308198342,train
+sample_053,simple_audio_data/audio/sample_053.wav,A hound woofing in the background,animal,2.664867264538945,train
+sample_054,simple_audio_data/audio/sample_054.wav,A canine yelping in the far away,animal,3.337112959261834,train
+sample_055,simple_audio_data/audio/sample_055.wav,Light drizzle descending on leaves,nature,2.052187053627538,train
+sample_056,simple_audio_data/audio/sample_056.wav,A automobile motor beginning,vehicle,3.597876427734144,train
+sample_057,simple_audio_data/audio/sample_057.wav,A vehicle engine starting,vehicle,3.1293369872524983,train
+sample_058,simple_audio_data/audio/sample_058.wav,A individual delivering an fascinating speech,speech,2.995163266754016,train
+sample_059,simple_audio_data/audio/sample_059.wav,Mild shower falling on leaves,nature,2.6198268720933404,train
+sample_060,simple_audio_data/audio/sample_060.wav,Gentle rain pattering on leaves,nature,3.891457801010045,train
+sample_061,simple_audio_data/audio/sample_061.wav,A car machine igniting,vehicle,2.6534842730068635,train
+sample_062,simple_audio_data/audio/sample_062.wav,A keyboard performing lovely melody,music,3.992846944219586,train
+sample_063,simple_audio_data/audio/sample_063.wav,A grand piano playing gorgeous tune,music,4.971557327507697,train
+sample_064,simple_audio_data/audio/sample_064.wav,A human giving an interesting talk,speech,4.845311676606906,train
+sample_065,simple_audio_data/audio/sample_065.wav,A motorcar motor commencing,vehicle,3.334915403412308,train
+sample_066,simple_audio_data/audio/sample_066.wav,A dog barking in the distance,animal,2.1039010440392056,train
+sample_067,simple_audio_data/audio/sample_067.wav,A person presenting an engaging presentation,speech,4.859497793730363,train
+sample_068,simple_audio_data/audio/sample_068.wav,A speaker offering an captivating lecture,speech,4.376616746662332,train
+sample_069,simple_audio_data/audio/sample_069.wav,A piano executing beautiful music,music,3.0772288469915656,train
+sample_070,simple_audio_data/audio/sample_070.wav,A instrument rendering stunning harmony,music,2.8732311516600246,train
+sample_071,simple_audio_data/audio/sample_071.wav,A automobile engine beginning,vehicle,3.777764331027925,train
+sample_072,simple_audio_data/audio/sample_072.wav,A pooch howling in the remote,animal,4.703591018074393,train
+sample_073,simple_audio_data/audio/sample_073.wav,A keyboard performing lovely melody,music,4.760737100969726,train
+sample_074,simple_audio_data/audio/sample_074.wav,A vehicle machine starting,vehicle,4.802505593176994,train
+sample_075,simple_audio_data/audio/sample_075.wav,A hound woofing in the background,animal,2.9697266861355787,train
+sample_076,simple_audio_data/audio/sample_076.wav,A canine yelping in the far away,animal,2.497777710691796,train
+sample_077,simple_audio_data/audio/sample_077.wav,A dog barking in the distance,animal,3.8200129878029614,train
+sample_078,simple_audio_data/audio/sample_078.wav,A grand piano playing gorgeous tune,music,3.8387435641648864,train
+sample_079,simple_audio_data/audio/sample_079.wav,Soft rainfall dropping on leaves,nature,3.6701090148225095,train
+sample_080,simple_audio_data/audio/sample_080.wav,Light drizzle descending on leaves,nature,4.921158885998948,train
+sample_081,simple_audio_data/audio/sample_081.wav,A car motor igniting,vehicle,3.9510586594842345,train
+sample_082,simple_audio_data/audio/sample_082.wav,A motorcar engine commencing,vehicle,3.623855592369106,train
+sample_083,simple_audio_data/audio/sample_083.wav,A individual delivering an fascinating speech,speech,2.696314450014183,train
+sample_084,simple_audio_data/audio/sample_084.wav,A automobile machine beginning,vehicle,3.4382700904957577,train
+sample_085,simple_audio_data/audio/sample_085.wav,A vehicle motor starting,vehicle,3.147522575016647,train
+sample_086,simple_audio_data/audio/sample_086.wav,A piano executing beautiful music,music,3.59246264273108,train
+sample_087,simple_audio_data/audio/sample_087.wav,A pooch howling in the remote,animal,2.1342518393488845,train
+sample_088,simple_audio_data/audio/sample_088.wav,A human giving an interesting talk,speech,4.652679290856893,train
+sample_089,simple_audio_data/audio/sample_089.wav,A hound woofing in the background,animal,4.918151874161148,train
+sample_090,simple_audio_data/audio/sample_090.wav,A instrument rendering stunning harmony,music,3.523101939582353,train
+sample_091,simple_audio_data/audio/sample_091.wav,A canine yelping in the far away,animal,4.406717904880794,train
+sample_092,simple_audio_data/audio/sample_092.wav,A car engine igniting,vehicle,4.664234917795309,train
+sample_093,simple_audio_data/audio/sample_093.wav,A dog barking in the distance,animal,3.68562422091341,train
+sample_094,simple_audio_data/audio/sample_094.wav,A motorcar machine commencing,vehicle,4.977524491754341,train
+sample_095,simple_audio_data/audio/sample_095.wav,Mild shower falling on leaves,nature,4.235133833762861,train
+sample_096,simple_audio_data/audio/sample_096.wav,A keyboard performing lovely melody,music,3.9720727069360273,train
+sample_097,simple_audio_data/audio/sample_097.wav,A person presenting an engaging presentation,speech,2.656155129282254,train
+sample_098,simple_audio_data/audio/sample_098.wav,Gentle rain pattering on leaves,nature,3.498147925426044,train
+sample_099,simple_audio_data/audio/sample_099.wav,Soft rainfall dropping on leaves,nature,2.284693270789246,train
+sample_100,simple_audio_data/audio/sample_100.wav,Light drizzle descending on leaves,nature,4.67478801810291,train
+sample_101,simple_audio_data/audio/sample_101.wav,Mild shower falling on leaves,nature,2.063081259828814,train
+sample_102,simple_audio_data/audio/sample_102.wav,A automobile motor beginning,vehicle,2.276247921908448,train
+sample_103,simple_audio_data/audio/sample_103.wav,A speaker offering an captivating lecture,speech,3.707754242242146,train
+sample_104,simple_audio_data/audio/sample_104.wav,A individual delivering an fascinating speech,speech,3.685890576195032,train
+sample_105,simple_audio_data/audio/sample_105.wav,A human giving an interesting talk,speech,4.05375247077724,train
+sample_106,simple_audio_data/audio/sample_106.wav,A pooch howling in the remote,animal,2.553529604509021,train
+sample_107,simple_audio_data/audio/sample_107.wav,A vehicle engine starting,vehicle,2.0398079101460134,train
+sample_108,simple_audio_data/audio/sample_108.wav,A person presenting an engaging presentation,speech,4.211058532788622,train
+sample_109,simple_audio_data/audio/sample_109.wav,A hound woofing in the background,animal,3.1931095187478205,train
+sample_110,simple_audio_data/audio/sample_110.wav,A speaker offering an captivating lecture,speech,4.890803971020205,train
+sample_111,simple_audio_data/audio/sample_111.wav,A canine yelping in the far away,animal,4.729408545365347,train
+sample_112,simple_audio_data/audio/sample_112.wav,A grand piano playing gorgeous tune,music,3.1872651857666043,train
+sample_113,simple_audio_data/audio/sample_113.wav,A car machine igniting,vehicle,4.6600125165045085,train
+sample_114,simple_audio_data/audio/sample_114.wav,Gentle rain pattering on leaves,nature,4.658683194438359,train
+sample_115,simple_audio_data/audio/sample_115.wav,A dog barking in the distance,animal,3.2234793081894244,train
+sample_116,simple_audio_data/audio/sample_116.wav,A individual delivering an fascinating speech,speech,4.348746156589028,train
+sample_117,simple_audio_data/audio/sample_117.wav,A pooch howling in the remote,animal,2.337022048255471,train
+sample_118,simple_audio_data/audio/sample_118.wav,A human giving an interesting talk,speech,3.520857807836901,train
+sample_119,simple_audio_data/audio/sample_119.wav,Soft rainfall dropping on leaves,nature,3.289396786907892,train
+sample_120,simple_audio_data/audio/sample_120.wav,Light drizzle descending on leaves,nature,4.315845719903702,train
+sample_121,simple_audio_data/audio/sample_121.wav,A person presenting an engaging presentation,speech,4.338979199211389,train
+sample_122,simple_audio_data/audio/sample_122.wav,A piano executing beautiful music,music,3.040082551863427,train
+sample_123,simple_audio_data/audio/sample_123.wav,A speaker offering an captivating lecture,speech,2.6772765380381838,train
+sample_124,simple_audio_data/audio/sample_124.wav,Mild shower falling on leaves,nature,2.769993272015097,train
+sample_125,simple_audio_data/audio/sample_125.wav,A hound woofing in the background,animal,2.0101066797595486,train
+sample_126,simple_audio_data/audio/sample_126.wav,A individual delivering an fascinating speech,speech,4.837044697515902,train
+sample_127,simple_audio_data/audio/sample_127.wav,A human giving an interesting talk,speech,4.329590375741928,train
+sample_128,simple_audio_data/audio/sample_128.wav,A instrument rendering stunning harmony,music,4.915312238587973,train
+sample_129,simple_audio_data/audio/sample_129.wav,A motorcar motor commencing,vehicle,3.974922855733341,train
+sample_130,simple_audio_data/audio/sample_130.wav,A person presenting an engaging presentation,speech,3.650824696644553,train
+sample_131,simple_audio_data/audio/sample_131.wav,Gentle rain pattering on leaves,nature,3.4574420334628275,train
+sample_132,simple_audio_data/audio/sample_132.wav,A speaker offering an captivating lecture,speech,3.24105151345026,train
+sample_133,simple_audio_data/audio/sample_133.wav,Soft rainfall dropping on leaves,nature,2.018798975836407,train
+sample_134,simple_audio_data/audio/sample_134.wav,A keyboard performing lovely melody,music,4.651059543652693,train
+sample_135,simple_audio_data/audio/sample_135.wav,Light drizzle descending on leaves,nature,4.425372470813585,train
+sample_136,simple_audio_data/audio/sample_136.wav,A individual delivering an fascinating speech,speech,4.243902846070855,train
+sample_137,simple_audio_data/audio/sample_137.wav,A human giving an interesting talk,speech,2.055389760573722,train
+sample_138,simple_audio_data/audio/sample_138.wav,A canine yelping in the far away,animal,3.7566955572580247,train
+sample_139,simple_audio_data/audio/sample_139.wav,Mild shower falling on leaves,nature,4.722157149607408,train
+sample_140,simple_audio_data/audio/sample_140.wav,A grand piano playing gorgeous tune,music,4.902611271761076,train
+sample_141,simple_audio_data/audio/sample_141.wav,A automobile engine beginning,vehicle,2.4018514857539186,train
+sample_142,simple_audio_data/audio/sample_142.wav,A piano executing beautiful music,music,4.3352449796648,train
+sample_143,simple_audio_data/audio/sample_143.wav,Gentle rain pattering on leaves,nature,2.523144919171025,train
+sample_144,simple_audio_data/audio/sample_144.wav,A person presenting an engaging presentation,speech,4.98559703013683,train
+sample_145,simple_audio_data/audio/sample_145.wav,A vehicle machine starting,vehicle,3.907508581941485,train
+sample_146,simple_audio_data/audio/sample_146.wav,A instrument rendering stunning harmony,music,4.78150307202561,train
+sample_147,simple_audio_data/audio/sample_147.wav,A dog barking in the distance,animal,4.128890227662874,train
+sample_148,simple_audio_data/audio/sample_148.wav,A speaker offering an captivating lecture,speech,4.629272051717865,train
+sample_149,simple_audio_data/audio/sample_149.wav,Soft rainfall dropping on leaves,nature,2.5008457452194905,train
+sample_150,simple_audio_data/audio/sample_150.wav,A individual delivering an fascinating speech,speech,3.751231857133456,train
+sample_151,simple_audio_data/audio/sample_151.wav,A human giving an interesting talk,speech,4.984265935771963,train
+sample_152,simple_audio_data/audio/sample_152.wav,A pooch howling in the remote,animal,2.565906754387148,train
+sample_153,simple_audio_data/audio/sample_153.wav,A car motor igniting,vehicle,4.908244689532648,train
+sample_154,simple_audio_data/audio/sample_154.wav,A hound woofing in the background,animal,2.242366546197104,train
+sample_155,simple_audio_data/audio/sample_155.wav,A motorcar engine commencing,vehicle,3.4362207060459866,train
+sample_156,simple_audio_data/audio/sample_156.wav,A automobile machine beginning,vehicle,3.891829664270348,train
+sample_157,simple_audio_data/audio/sample_157.wav,A keyboard performing lovely melody,music,3.54060976592063,train
+sample_158,simple_audio_data/audio/sample_158.wav,A canine yelping in the far away,animal,2.776308478247517,train
+sample_159,simple_audio_data/audio/sample_159.wav,A person presenting an engaging presentation,speech,3.72851715053612,train
+sample_160,simple_audio_data/audio/sample_160.wav,A speaker offering an captivating lecture,speech,2.5048697401498248,train
+sample_161,simple_audio_data/audio/sample_161.wav,A individual delivering an fascinating speech,speech,3.21274970509078,train
+sample_162,simple_audio_data/audio/sample_162.wav,A human giving an interesting talk,speech,4.048198071126182,train
+sample_163,simple_audio_data/audio/sample_163.wav,Light drizzle descending on leaves,nature,4.431392600806759,train
+sample_164,simple_audio_data/audio/sample_164.wav,A person presenting an engaging presentation,speech,3.374758582011302,train
+sample_165,simple_audio_data/audio/sample_165.wav,Mild shower falling on leaves,nature,2.1972432422640957,train
+sample_166,simple_audio_data/audio/sample_166.wav,A speaker offering an captivating lecture,speech,3.925632435692805,train
+sample_167,simple_audio_data/audio/sample_167.wav,Gentle rain pattering on leaves,nature,4.64461222143898,train
+sample_168,simple_audio_data/audio/sample_168.wav,A grand piano playing gorgeous tune,music,2.5865140789955445,train
+sample_169,simple_audio_data/audio/sample_169.wav,A piano executing beautiful music,music,3.9137078195013175,train
+sample_170,simple_audio_data/audio/sample_170.wav,A dog barking in the distance,animal,2.8609020612923755,train
+sample_171,simple_audio_data/audio/sample_171.wav,A vehicle motor starting,vehicle,2.278855855506224,train
+sample_172,simple_audio_data/audio/sample_172.wav,A instrument rendering stunning harmony,music,2.681857941228936,train
+sample_173,simple_audio_data/audio/sample_173.wav,A keyboard performing lovely melody,music,2.248760365045909,train
+sample_174,simple_audio_data/audio/sample_174.wav,A car engine igniting,vehicle,2.2665625962708678,train
+sample_175,simple_audio_data/audio/sample_175.wav,A individual delivering an fascinating speech,speech,2.187122126240824,train
+sample_176,simple_audio_data/audio/sample_176.wav,Soft rainfall dropping on leaves,nature,4.234570166577878,train
+sample_177,simple_audio_data/audio/sample_177.wav,A pooch howling in the remote,animal,2.3174036022290565,train
+sample_178,simple_audio_data/audio/sample_178.wav,Light drizzle descending on leaves,nature,2.158734379219308,train
+sample_179,simple_audio_data/audio/sample_179.wav,A human giving an interesting talk,speech,3.802346534491985,train
+sample_180,simple_audio_data/audio/sample_180.wav,Mild shower falling on leaves,nature,4.476724978715466,train
+sample_181,simple_audio_data/audio/sample_181.wav,A grand piano playing gorgeous tune,music,4.392488279540187,train
+sample_182,simple_audio_data/audio/sample_182.wav,Gentle rain pattering on leaves,nature,4.972306353893137,train
+sample_183,simple_audio_data/audio/sample_183.wav,Soft rainfall dropping on leaves,nature,4.13984322355162,train
+sample_184,simple_audio_data/audio/sample_184.wav,A hound woofing in the background,animal,3.645001617349436,train
+sample_185,simple_audio_data/audio/sample_185.wav,A person presenting an engaging presentation,speech,3.3544943728652488,train
+sample_186,simple_audio_data/audio/sample_186.wav,A speaker offering an captivating lecture,speech,3.197619659359812,train
+sample_187,simple_audio_data/audio/sample_187.wav,A motorcar machine commencing,vehicle,3.622547020353866,train
+sample_188,simple_audio_data/audio/sample_188.wav,A individual delivering an fascinating speech,speech,4.773876919749931,train
+sample_189,simple_audio_data/audio/sample_189.wav,A canine yelping in the far away,animal,3.984350607640625,train
+sample_190,simple_audio_data/audio/sample_190.wav,A human giving an interesting talk,speech,4.166847691708772,train
+sample_191,simple_audio_data/audio/sample_191.wav,A piano executing beautiful music,music,4.799407022539476,train
+sample_192,simple_audio_data/audio/sample_192.wav,A instrument rendering stunning harmony,music,3.0582943532952545,train
+sample_193,simple_audio_data/audio/sample_193.wav,A keyboard performing lovely melody,music,3.378589082859139,train
+sample_194,simple_audio_data/audio/sample_194.wav,A dog barking in the distance,animal,3.3331985874458434,train
+sample_195,simple_audio_data/audio/sample_195.wav,A person presenting an engaging presentation,speech,2.445043258492058,train
+sample_196,simple_audio_data/audio/sample_196.wav,A automobile motor beginning,vehicle,4.482270150022615,train
+sample_197,simple_audio_data/audio/sample_197.wav,A speaker offering an captivating lecture,speech,2.098081831093666,train
+sample_198,simple_audio_data/audio/sample_198.wav,A grand piano playing gorgeous tune,music,3.2731163649165094,train
+sample_199,simple_audio_data/audio/sample_199.wav,A piano executing beautiful music,music,3.76894844543218,train
+sample_200,simple_audio_data/audio/sample_200.wav,A vehicle engine starting,vehicle,3.893335956503422,train
+sample_201,simple_audio_data/audio/sample_201.wav,A pooch howling in the remote,animal,3.418308004493652,train
+sample_202,simple_audio_data/audio/sample_202.wav,A car machine igniting,vehicle,2.108584813402069,train
+sample_203,simple_audio_data/audio/sample_203.wav,A individual delivering an fascinating speech,speech,2.900248689162104,train
+sample_204,simple_audio_data/audio/sample_204.wav,A instrument rendering stunning harmony,music,3.269519036609177,train
+sample_205,simple_audio_data/audio/sample_205.wav,Light drizzle descending on leaves,nature,2.1349258754148828,train
+sample_206,simple_audio_data/audio/sample_206.wav,A keyboard performing lovely melody,music,4.2728241418079325,train
+sample_207,simple_audio_data/audio/sample_207.wav,A hound woofing in the background,animal,3.504617144523949,train
+sample_208,simple_audio_data/audio/sample_208.wav,Mild shower falling on leaves,nature,3.0102120472104485,train
+sample_209,simple_audio_data/audio/sample_209.wav,A canine yelping in the far away,animal,3.614997399162033,train
+sample_210,simple_audio_data/audio/sample_210.wav,A dog barking in the distance,animal,2.5806620043712507,train
+sample_211,simple_audio_data/audio/sample_211.wav,A pooch howling in the remote,animal,4.2247366622854665,train
+sample_212,simple_audio_data/audio/sample_212.wav,Gentle rain pattering on leaves,nature,4.74866776928022,train
+sample_213,simple_audio_data/audio/sample_213.wav,A hound woofing in the background,animal,3.365279493000501,train
+sample_214,simple_audio_data/audio/sample_214.wav,A human giving an interesting talk,speech,2.291078027069672,train
+sample_215,simple_audio_data/audio/sample_215.wav,A person presenting an engaging presentation,speech,4.846517641600441,train
+sample_216,simple_audio_data/audio/sample_216.wav,A speaker offering an captivating lecture,speech,4.195187882000138,train
+sample_217,simple_audio_data/audio/sample_217.wav,Soft rainfall dropping on leaves,nature,2.225610562059446,train
+sample_218,simple_audio_data/audio/sample_218.wav,A motorcar motor commencing,vehicle,3.0938962203208638,train
+sample_219,simple_audio_data/audio/sample_219.wav,A canine yelping in the far away,animal,3.645527326720529,train
+sample_220,simple_audio_data/audio/sample_220.wav,A dog barking in the distance,animal,2.28970228632961,train
+sample_221,simple_audio_data/audio/sample_221.wav,Light drizzle descending on leaves,nature,2.960132890080528,train
+sample_222,simple_audio_data/audio/sample_222.wav,A individual delivering an fascinating speech,speech,3.782544026339601,train
+sample_223,simple_audio_data/audio/sample_223.wav,A human giving an interesting talk,speech,4.005688573619587,train
+sample_224,simple_audio_data/audio/sample_224.wav,A automobile engine beginning,vehicle,3.3513241030395595,train
+sample_225,simple_audio_data/audio/sample_225.wav,A grand piano playing gorgeous tune,music,4.433412935530491,train
+sample_226,simple_audio_data/audio/sample_226.wav,A piano executing beautiful music,music,2.271042355208615,train
+sample_227,simple_audio_data/audio/sample_227.wav,A pooch howling in the remote,animal,4.381505100484927,train
+sample_228,simple_audio_data/audio/sample_228.wav,Mild shower falling on leaves,nature,4.245818876920076,train
+sample_229,simple_audio_data/audio/sample_229.wav,A person presenting an engaging presentation,speech,2.838423190438495,train
+sample_230,simple_audio_data/audio/sample_230.wav,A instrument rendering stunning harmony,music,4.067748124093146,train
+sample_231,simple_audio_data/audio/sample_231.wav,Gentle rain pattering on leaves,nature,4.97993687367098,train
+sample_232,simple_audio_data/audio/sample_232.wav,A keyboard performing lovely melody,music,4.599344003344127,train
+sample_233,simple_audio_data/audio/sample_233.wav,A grand piano playing gorgeous tune,music,2.962660096703809,train
+sample_234,simple_audio_data/audio/sample_234.wav,A hound woofing in the background,animal,3.2285244449945227,train
+sample_235,simple_audio_data/audio/sample_235.wav,Soft rainfall dropping on leaves,nature,2.1368185930493606,train
+sample_236,simple_audio_data/audio/sample_236.wav,A canine yelping in the far away,animal,2.35405859970864,train
+sample_237,simple_audio_data/audio/sample_237.wav,A speaker offering an captivating lecture,speech,2.8944254634062787,train
+sample_238,simple_audio_data/audio/sample_238.wav,A dog barking in the distance,animal,4.154497106805469,train
+sample_239,simple_audio_data/audio/sample_239.wav,Light drizzle descending on leaves,nature,3.303159775940692,train
+sample_240,simple_audio_data/audio/sample_240.wav,A individual delivering an fascinating speech,speech,3.4377304052239324,train
+sample_241,simple_audio_data/audio/sample_241.wav,A vehicle machine starting,vehicle,3.650174463652157,train
+sample_242,simple_audio_data/audio/sample_242.wav,Mild shower falling on leaves,nature,3.186529902351647,train
+sample_243,simple_audio_data/audio/sample_243.wav,A human giving an interesting talk,speech,4.240806110611077,train
+sample_244,simple_audio_data/audio/sample_244.wav,A pooch howling in the remote,animal,3.4618471986611645,train
+sample_245,simple_audio_data/audio/sample_245.wav,A hound woofing in the background,animal,2.603238627002225,train
+sample_246,simple_audio_data/audio/sample_246.wav,A piano executing beautiful music,music,2.920407458155214,train
+sample_247,simple_audio_data/audio/sample_247.wav,A car motor igniting,vehicle,2.1056144564043078,train
+sample_248,simple_audio_data/audio/sample_248.wav,A canine yelping in the far away,animal,2.076821866165141,train
+sample_249,simple_audio_data/audio/sample_249.wav,Gentle rain pattering on leaves,nature,4.27118873098909,train
+sample_250,simple_audio_data/audio/sample_250.wav,A motorcar engine commencing,vehicle,3.8508012237023976,train
+sample_251,simple_audio_data/audio/sample_251.wav,A instrument rendering stunning harmony,music,2.6737227722754944,train
+sample_252,simple_audio_data/audio/sample_252.wav,A person presenting an engaging presentation,speech,4.003481170667071,train
+sample_253,simple_audio_data/audio/sample_253.wav,A keyboard performing lovely melody,music,3.651707055668021,train
+sample_254,simple_audio_data/audio/sample_254.wav,A automobile machine beginning,vehicle,2.128019417616133,train
+sample_255,simple_audio_data/audio/sample_255.wav,A dog barking in the distance,animal,4.68525955246192,train
+sample_256,simple_audio_data/audio/sample_256.wav,A grand piano playing gorgeous tune,music,4.32404190481514,train
+sample_257,simple_audio_data/audio/sample_257.wav,A piano executing beautiful music,music,2.2218867534112814,train
+sample_258,simple_audio_data/audio/sample_258.wav,A pooch howling in the remote,animal,4.924522543641761,train
+sample_259,simple_audio_data/audio/sample_259.wav,A hound woofing in the background,animal,2.764538853453165,train
+sample_260,simple_audio_data/audio/sample_260.wav,A speaker offering an captivating lecture,speech,2.717424715293898,train
+sample_261,simple_audio_data/audio/sample_261.wav,A vehicle motor starting,vehicle,3.856869160089601,train
+sample_262,simple_audio_data/audio/sample_262.wav,A instrument rendering stunning harmony,music,2.452837233693451,train
+sample_263,simple_audio_data/audio/sample_263.wav,A individual delivering an fascinating speech,speech,4.681290363978068,train
+sample_264,simple_audio_data/audio/sample_264.wav,A human giving an interesting talk,speech,4.061864017757358,train
+sample_265,simple_audio_data/audio/sample_265.wav,A canine yelping in the far away,animal,2.446740893331456,train
+sample_266,simple_audio_data/audio/sample_266.wav,A person presenting an engaging presentation,speech,3.1401502850381653,train
+sample_267,simple_audio_data/audio/sample_267.wav,A car engine igniting,vehicle,3.1710401871069216,train
+sample_268,simple_audio_data/audio/sample_268.wav,Soft rainfall dropping on leaves,nature,4.627725814487926,train
+sample_269,simple_audio_data/audio/sample_269.wav,A speaker offering an captivating lecture,speech,4.940064730038323,train
+sample_270,simple_audio_data/audio/sample_270.wav,A motorcar machine commencing,vehicle,4.941349228830549,train
+sample_271,simple_audio_data/audio/sample_271.wav,A keyboard performing lovely melody,music,2.5315457814158115,train
+sample_272,simple_audio_data/audio/sample_272.wav,A dog barking in the distance,animal,2.547594206770148,train
+sample_273,simple_audio_data/audio/sample_273.wav,Light drizzle descending on leaves,nature,4.91745587720029,train
+sample_274,simple_audio_data/audio/sample_274.wav,A individual delivering an fascinating speech,speech,4.649985631618127,train
+sample_275,simple_audio_data/audio/sample_275.wav,A grand piano playing gorgeous tune,music,3.011523513666546,train
+sample_276,simple_audio_data/audio/sample_276.wav,A human giving an interesting talk,speech,4.048986891234262,train
+sample_277,simple_audio_data/audio/sample_277.wav,A automobile motor beginning,vehicle,4.024369288268463,train
+sample_278,simple_audio_data/audio/sample_278.wav,A person presenting an engaging presentation,speech,2.9219474131279437,train
+sample_279,simple_audio_data/audio/sample_279.wav,A speaker offering an captivating lecture,speech,2.1026337684171583,train
+sample_280,simple_audio_data/audio/sample_280.wav,A vehicle engine starting,vehicle,3.0099401560087777,train
+sample_281,simple_audio_data/audio/sample_281.wav,A pooch howling in the remote,animal,4.795846416404707,train
+sample_282,simple_audio_data/audio/sample_282.wav,A hound woofing in the background,animal,2.4395983678522115,train
+sample_283,simple_audio_data/audio/sample_283.wav,Mild shower falling on leaves,nature,3.846200887625724,train
+sample_284,simple_audio_data/audio/sample_284.wav,A piano executing beautiful music,music,2.616780030083564,train
+sample_285,simple_audio_data/audio/sample_285.wav,A instrument rendering stunning harmony,music,2.882091731852738,train
+sample_286,simple_audio_data/audio/sample_286.wav,A car machine igniting,vehicle,3.2457834882616323,train
+sample_287,simple_audio_data/audio/sample_287.wav,A individual delivering an fascinating speech,speech,2.110307108018312,train
+sample_288,simple_audio_data/audio/sample_288.wav,A human giving an interesting talk,speech,4.958490997930647,train
+sample_289,simple_audio_data/audio/sample_289.wav,A keyboard performing lovely melody,music,2.670882261998558,train
+sample_290,simple_audio_data/audio/sample_290.wav,A person presenting an engaging presentation,speech,2.1500346227286533,train
+sample_291,simple_audio_data/audio/sample_291.wav,A speaker offering an captivating lecture,speech,3.571130574094383,train
+sample_292,simple_audio_data/audio/sample_292.wav,A canine yelping in the far away,animal,2.933965550236102,train
+sample_293,simple_audio_data/audio/sample_293.wav,A dog barking in the distance,animal,2.13748044597764,train
+sample_294,simple_audio_data/audio/sample_294.wav,A grand piano playing gorgeous tune,music,4.359350453669359,train
+sample_295,simple_audio_data/audio/sample_295.wav,A individual delivering an fascinating speech,speech,2.570937842548002,train
+sample_296,simple_audio_data/audio/sample_296.wav,A pooch howling in the remote,animal,3.376288998194652,train
+sample_297,simple_audio_data/audio/sample_297.wav,A motorcar motor commencing,vehicle,3.1924765529143917,train
+sample_298,simple_audio_data/audio/sample_298.wav,A piano executing beautiful music,music,3.770627924786772,train
+sample_299,simple_audio_data/audio/sample_299.wav,A human giving an interesting talk,speech,3.420578605157008,train
+sample_300,simple_audio_data/audio/sample_300.wav,A instrument rendering stunning harmony,music,4.948698927749599,train
+sample_301,simple_audio_data/audio/sample_301.wav,Gentle rain pattering on leaves,nature,2.841303155124036,train
+sample_302,simple_audio_data/audio/sample_302.wav,A keyboard performing lovely melody,music,4.26228270282033,train
+sample_303,simple_audio_data/audio/sample_303.wav,A person presenting an engaging presentation,speech,3.9567578434512423,train
+sample_304,simple_audio_data/audio/sample_304.wav,Soft rainfall dropping on leaves,nature,4.931641479079298,train
+sample_305,simple_audio_data/audio/sample_305.wav,A speaker offering an captivating lecture,speech,2.490234722204172,train
+sample_306,simple_audio_data/audio/sample_306.wav,A automobile engine beginning,vehicle,4.8593228008575,train
+sample_307,simple_audio_data/audio/sample_307.wav,Light drizzle descending on leaves,nature,4.879928369437568,train
+sample_308,simple_audio_data/audio/sample_308.wav,A individual delivering an fascinating speech,speech,4.843501227394446,train
+sample_309,simple_audio_data/audio/sample_309.wav,Mild shower falling on leaves,nature,4.43579086971925,train
+sample_310,simple_audio_data/audio/sample_310.wav,Gentle rain pattering on leaves,nature,3.02258420104768,train
+sample_311,simple_audio_data/audio/sample_311.wav,A grand piano playing gorgeous tune,music,4.523463660666668,train
+sample_312,simple_audio_data/audio/sample_312.wav,A vehicle machine starting,vehicle,4.893158796366137,train
+sample_313,simple_audio_data/audio/sample_313.wav,A piano executing beautiful music,music,3.302557250652863,train
+sample_314,simple_audio_data/audio/sample_314.wav,A instrument rendering stunning harmony,music,3.8829604446740937,train
+sample_315,simple_audio_data/audio/sample_315.wav,A keyboard performing lovely melody,music,3.855367626054081,train
+sample_316,simple_audio_data/audio/sample_316.wav,A hound woofing in the background,animal,4.419367811898057,train
+sample_317,simple_audio_data/audio/sample_317.wav,A grand piano playing gorgeous tune,music,2.546722564784746,train
+sample_318,simple_audio_data/audio/sample_318.wav,Soft rainfall dropping on leaves,nature,3.8318178831405207,train
+sample_319,simple_audio_data/audio/sample_319.wav,A piano executing beautiful music,music,3.0256880933427297,train
+sample_320,simple_audio_data/audio/sample_320.wav,A human giving an interesting talk,speech,3.7125608987903567,train
+sample_321,simple_audio_data/audio/sample_321.wav,A car motor igniting,vehicle,2.339874216850971,train
+sample_322,simple_audio_data/audio/sample_322.wav,A canine yelping in the far away,animal,2.715183727851363,train
+sample_323,simple_audio_data/audio/sample_323.wav,Light drizzle descending on leaves,nature,2.255141176570356,train
+sample_324,simple_audio_data/audio/sample_324.wav,A dog barking in the distance,animal,2.064851474159591,train
+sample_325,simple_audio_data/audio/sample_325.wav,A motorcar engine commencing,vehicle,2.935899149935008,train
+sample_326,simple_audio_data/audio/sample_326.wav,A person presenting an engaging presentation,speech,3.973581570518917,train
+sample_327,simple_audio_data/audio/sample_327.wav,A automobile machine beginning,vehicle,3.6309748901485546,train
+sample_328,simple_audio_data/audio/sample_328.wav,A speaker offering an captivating lecture,speech,4.797606018854639,train
+sample_329,simple_audio_data/audio/sample_329.wav,A pooch howling in the remote,animal,2.0210049017780958,train
+sample_330,simple_audio_data/audio/sample_330.wav,A individual delivering an fascinating speech,speech,4.52509803271091,train
+sample_331,simple_audio_data/audio/sample_331.wav,A vehicle motor starting,vehicle,3.911947348051291,train
+sample_332,simple_audio_data/audio/sample_332.wav,A human giving an interesting talk,speech,3.2797643858906778,train
+sample_333,simple_audio_data/audio/sample_333.wav,A instrument rendering stunning harmony,music,3.988112143289287,train
+sample_334,simple_audio_data/audio/sample_334.wav,A car engine igniting,vehicle,2.451587313723837,train
+sample_335,simple_audio_data/audio/sample_335.wav,Mild shower falling on leaves,nature,2.143788973805499,train
+sample_336,simple_audio_data/audio/sample_336.wav,Gentle rain pattering on leaves,nature,2.916575903614992,train
+sample_337,simple_audio_data/audio/sample_337.wav,Soft rainfall dropping on leaves,nature,2.909037665604509,train
+sample_338,simple_audio_data/audio/sample_338.wav,A person presenting an engaging presentation,speech,4.319299479478992,train
+sample_339,simple_audio_data/audio/sample_339.wav,A keyboard performing lovely melody,music,2.932184094751722,train
+sample_340,simple_audio_data/audio/sample_340.wav,A motorcar machine commencing,vehicle,4.070710334072086,train
+sample_341,simple_audio_data/audio/sample_341.wav,A hound woofing in the background,animal,3.470453141094154,train
+sample_342,simple_audio_data/audio/sample_342.wav,A automobile motor beginning,vehicle,3.00218414596626,train
+sample_343,simple_audio_data/audio/sample_343.wav,A grand piano playing gorgeous tune,music,2.984620920082072,train
+sample_344,simple_audio_data/audio/sample_344.wav,A speaker offering an captivating lecture,speech,4.282015133996821,train
+sample_345,simple_audio_data/audio/sample_345.wav,A canine yelping in the far away,animal,4.258423790606798,train
+sample_346,simple_audio_data/audio/sample_346.wav,A individual delivering an fascinating speech,speech,4.718158681392837,train
+sample_347,simple_audio_data/audio/sample_347.wav,Light drizzle descending on leaves,nature,3.427142834775476,train
+sample_348,simple_audio_data/audio/sample_348.wav,A human giving an interesting talk,speech,3.823275266985355,train
+sample_349,simple_audio_data/audio/sample_349.wav,A person presenting an engaging presentation,speech,3.096938175876848,train
+sample_350,simple_audio_data/audio/sample_350.wav,A vehicle engine starting,vehicle,2.7590443839677263,val
+sample_351,simple_audio_data/audio/sample_351.wav,A piano executing beautiful music,music,3.664577611938873,val
+sample_352,simple_audio_data/audio/sample_352.wav,A dog barking in the distance,animal,2.0209916870822284,val
+sample_353,simple_audio_data/audio/sample_353.wav,A speaker offering an captivating lecture,speech,2.076413852408771,val
+sample_354,simple_audio_data/audio/sample_354.wav,Mild shower falling on leaves,nature,4.186672910111363,val
+sample_355,simple_audio_data/audio/sample_355.wav,A car machine igniting,vehicle,3.9881916182337513,val
+sample_356,simple_audio_data/audio/sample_356.wav,A pooch howling in the remote,animal,3.3525659152430745,val
+sample_357,simple_audio_data/audio/sample_357.wav,A hound woofing in the background,animal,4.2308751070462645,val
+sample_358,simple_audio_data/audio/sample_358.wav,Gentle rain pattering on leaves,nature,4.423153976758135,val
+sample_359,simple_audio_data/audio/sample_359.wav,Soft rainfall dropping on leaves,nature,3.572531391571028,val
+sample_360,simple_audio_data/audio/sample_360.wav,A canine yelping in the far away,animal,2.711233983178852,val
+sample_361,simple_audio_data/audio/sample_361.wav,A instrument rendering stunning harmony,music,4.030455509168721,val
+sample_362,simple_audio_data/audio/sample_362.wav,A motorcar motor commencing,vehicle,2.489064285459031,val
+sample_363,simple_audio_data/audio/sample_363.wav,A individual delivering an fascinating speech,speech,2.1342135847576373,val
+sample_364,simple_audio_data/audio/sample_364.wav,A automobile engine beginning,vehicle,4.737096323903531,val
+sample_365,simple_audio_data/audio/sample_365.wav,Light drizzle descending on leaves,nature,2.4824777113813767,val
+sample_366,simple_audio_data/audio/sample_366.wav,Mild shower falling on leaves,nature,2.5810188397680034,val
+sample_367,simple_audio_data/audio/sample_367.wav,A vehicle machine starting,vehicle,3.674423121824296,val
+sample_368,simple_audio_data/audio/sample_368.wav,Gentle rain pattering on leaves,nature,4.5147688554891365,val
+sample_369,simple_audio_data/audio/sample_369.wav,A human giving an interesting talk,speech,3.97260991040122,val
+sample_370,simple_audio_data/audio/sample_370.wav,A dog barking in the distance,animal,2.9075905022188278,val
+sample_371,simple_audio_data/audio/sample_371.wav,Soft rainfall dropping on leaves,nature,2.8921024832396247,val
+sample_372,simple_audio_data/audio/sample_372.wav,A pooch howling in the remote,animal,4.312015459194923,val
+sample_373,simple_audio_data/audio/sample_373.wav,A keyboard performing lovely melody,music,2.000831462525716,val
+sample_374,simple_audio_data/audio/sample_374.wav,A person presenting an engaging presentation,speech,3.7112109624129417,val
+sample_375,simple_audio_data/audio/sample_375.wav,A speaker offering an captivating lecture,speech,4.126770852100034,val
+sample_376,simple_audio_data/audio/sample_376.wav,A car motor igniting,vehicle,2.462680798959135,val
+sample_377,simple_audio_data/audio/sample_377.wav,A hound woofing in the background,animal,2.804648192925728,val
+sample_378,simple_audio_data/audio/sample_378.wav,A canine yelping in the far away,animal,4.281569051964202,val
+sample_379,simple_audio_data/audio/sample_379.wav,A grand piano playing gorgeous tune,music,2.1363876434032267,val
+sample_380,simple_audio_data/audio/sample_380.wav,A individual delivering an fascinating speech,speech,2.345549487042669,val
+sample_381,simple_audio_data/audio/sample_381.wav,Light drizzle descending on leaves,nature,3.4177948110138274,val
+sample_382,simple_audio_data/audio/sample_382.wav,A motorcar engine commencing,vehicle,3.944254089042441,val
+sample_383,simple_audio_data/audio/sample_383.wav,A automobile machine beginning,vehicle,2.92866420465528,val
+sample_384,simple_audio_data/audio/sample_384.wav,A dog barking in the distance,animal,3.1335962171206755,val
+sample_385,simple_audio_data/audio/sample_385.wav,A pooch howling in the remote,animal,2.136675669318635,val
+sample_386,simple_audio_data/audio/sample_386.wav,A human giving an interesting talk,speech,4.14614852785537,val
+sample_387,simple_audio_data/audio/sample_387.wav,A piano executing beautiful music,music,4.8693096937468,val
+sample_388,simple_audio_data/audio/sample_388.wav,Mild shower falling on leaves,nature,3.828480307570822,val
+sample_389,simple_audio_data/audio/sample_389.wav,A hound woofing in the background,animal,4.815144036874759,val
+sample_390,simple_audio_data/audio/sample_390.wav,A canine yelping in the far away,animal,4.915396527478793,val
+sample_391,simple_audio_data/audio/sample_391.wav,A vehicle motor starting,vehicle,2.010666256233071,val
+sample_392,simple_audio_data/audio/sample_392.wav,Gentle rain pattering on leaves,nature,2.143037231975556,val
+sample_393,simple_audio_data/audio/sample_393.wav,A instrument rendering stunning harmony,music,4.093992381096301,val
+sample_394,simple_audio_data/audio/sample_394.wav,A person presenting an engaging presentation,speech,2.3451392622063256,val
+sample_395,simple_audio_data/audio/sample_395.wav,A keyboard performing lovely melody,music,4.461781270559445,val
+sample_396,simple_audio_data/audio/sample_396.wav,A speaker offering an captivating lecture,speech,4.484393496127428,val
+sample_397,simple_audio_data/audio/sample_397.wav,Soft rainfall dropping on leaves,nature,4.535450004803222,val
+sample_398,simple_audio_data/audio/sample_398.wav,Light drizzle descending on leaves,nature,3.356675723196741,val
+sample_399,simple_audio_data/audio/sample_399.wav,A individual delivering an fascinating speech,speech,3.66928293350006,val
+sample_400,simple_audio_data/audio/sample_400.wav,A dog barking in the distance,animal,2.251349158087095,val
+sample_401,simple_audio_data/audio/sample_401.wav,A grand piano playing gorgeous tune,music,2.820211607791831,val
+sample_402,simple_audio_data/audio/sample_402.wav,A pooch howling in the remote,animal,2.463993551304294,val
+sample_403,simple_audio_data/audio/sample_403.wav,A car engine igniting,vehicle,2.8177411307721085,val
+sample_404,simple_audio_data/audio/sample_404.wav,A human giving an interesting talk,speech,2.999686748356539,val
+sample_405,simple_audio_data/audio/sample_405.wav,A hound woofing in the background,animal,2.7051609270968533,val
+sample_406,simple_audio_data/audio/sample_406.wav,A piano executing beautiful music,music,2.9349212100936666,val
+sample_407,simple_audio_data/audio/sample_407.wav,A instrument rendering stunning harmony,music,4.0132489648235135,val
+sample_408,simple_audio_data/audio/sample_408.wav,A keyboard performing lovely melody,music,4.852754730759176,val
+sample_409,simple_audio_data/audio/sample_409.wav,Mild shower falling on leaves,nature,4.982827772242264,val
+sample_410,simple_audio_data/audio/sample_410.wav,A person presenting an engaging presentation,speech,4.728124288673165,val
+sample_411,simple_audio_data/audio/sample_411.wav,A speaker offering an captivating lecture,speech,4.494636075737448,val
+sample_412,simple_audio_data/audio/sample_412.wav,A individual delivering an fascinating speech,speech,4.592817850355784,val
+sample_413,simple_audio_data/audio/sample_413.wav,A motorcar machine commencing,vehicle,2.0323018864387445,val
+sample_414,simple_audio_data/audio/sample_414.wav,A human giving an interesting talk,speech,2.753171717683034,val
+sample_415,simple_audio_data/audio/sample_415.wav,A person presenting an engaging presentation,speech,4.946875465461967,val
+sample_416,simple_audio_data/audio/sample_416.wav,A grand piano playing gorgeous tune,music,2.914804371970176,val
+sample_417,simple_audio_data/audio/sample_417.wav,A piano executing beautiful music,music,2.775244009745398,val
+sample_418,simple_audio_data/audio/sample_418.wav,A speaker offering an captivating lecture,speech,2.4903855564772712,val
+sample_419,simple_audio_data/audio/sample_419.wav,A individual delivering an fascinating speech,speech,2.0864308188092338,val
+sample_420,simple_audio_data/audio/sample_420.wav,A canine yelping in the far away,animal,2.733501084178429,val
+sample_421,simple_audio_data/audio/sample_421.wav,A instrument rendering stunning harmony,music,2.389707956161867,val
+sample_422,simple_audio_data/audio/sample_422.wav,A dog barking in the distance,animal,3.482964541294656,val
+sample_423,simple_audio_data/audio/sample_423.wav,A pooch howling in the remote,animal,4.610717272849016,val
+sample_424,simple_audio_data/audio/sample_424.wav,Gentle rain pattering on leaves,nature,2.1131852272983136,val
+sample_425,simple_audio_data/audio/sample_425.wav,Soft rainfall dropping on leaves,nature,3.595156069098868,test
+sample_426,simple_audio_data/audio/sample_426.wav,A hound woofing in the background,animal,4.295153295765152,test
+sample_427,simple_audio_data/audio/sample_427.wav,Light drizzle descending on leaves,nature,4.354284978043875,test
+sample_428,simple_audio_data/audio/sample_428.wav,A keyboard performing lovely melody,music,2.521341622818297,test
+sample_429,simple_audio_data/audio/sample_429.wav,A human giving an interesting talk,speech,4.722466975686151,test
+sample_430,simple_audio_data/audio/sample_430.wav,A canine yelping in the far away,animal,3.2025679947744017,test
+sample_431,simple_audio_data/audio/sample_431.wav,A dog barking in the distance,animal,2.009124418236019,test
+sample_432,simple_audio_data/audio/sample_432.wav,A automobile motor beginning,vehicle,3.615190523785447,test
+sample_433,simple_audio_data/audio/sample_433.wav,A vehicle engine starting,vehicle,4.386178419653564,test
+sample_434,simple_audio_data/audio/sample_434.wav,A person presenting an engaging presentation,speech,3.9770309659092833,test
+sample_435,simple_audio_data/audio/sample_435.wav,Mild shower falling on leaves,nature,4.13907312524376,test
+sample_436,simple_audio_data/audio/sample_436.wav,A pooch howling in the remote,animal,3.4416546040235816,test
+sample_437,simple_audio_data/audio/sample_437.wav,A speaker offering an captivating lecture,speech,4.791462198588165,test
+sample_438,simple_audio_data/audio/sample_438.wav,A hound woofing in the background,animal,2.1340853540602502,test
+sample_439,simple_audio_data/audio/sample_439.wav,A car machine igniting,vehicle,2.01878426131027,test
+sample_440,simple_audio_data/audio/sample_440.wav,Gentle rain pattering on leaves,nature,2.815305265121313,test
+sample_441,simple_audio_data/audio/sample_441.wav,A individual delivering an fascinating speech,speech,3.3096631472226736,test
+sample_442,simple_audio_data/audio/sample_442.wav,A grand piano playing gorgeous tune,music,4.5799680657193065,test
+sample_443,simple_audio_data/audio/sample_443.wav,Soft rainfall dropping on leaves,nature,2.144268569887564,test
+sample_444,simple_audio_data/audio/sample_444.wav,A motorcar motor commencing,vehicle,3.861060377978636,test
+sample_445,simple_audio_data/audio/sample_445.wav,A canine yelping in the far away,animal,2.1225996369596865,test
+sample_446,simple_audio_data/audio/sample_446.wav,A automobile engine beginning,vehicle,3.181127079599146,test
+sample_447,simple_audio_data/audio/sample_447.wav,A piano executing beautiful music,music,2.2144256152658346,test
+sample_448,simple_audio_data/audio/sample_448.wav,A vehicle machine starting,vehicle,2.676247424282208,test
+sample_449,simple_audio_data/audio/sample_449.wav,A car motor igniting,vehicle,4.991968879027869,test
+sample_450,simple_audio_data/audio/sample_450.wav,A instrument rendering stunning harmony,music,3.231050358334372,test
+sample_451,simple_audio_data/audio/sample_451.wav,A dog barking in the distance,animal,3.61220979212351,test
+sample_452,simple_audio_data/audio/sample_452.wav,A pooch howling in the remote,animal,3.751217816816097,test
+sample_453,simple_audio_data/audio/sample_453.wav,A human giving an interesting talk,speech,3.949599026230344,test
+sample_454,simple_audio_data/audio/sample_454.wav,A keyboard performing lovely melody,music,3.946505426091543,test
+sample_455,simple_audio_data/audio/sample_455.wav,Light drizzle descending on leaves,nature,2.863165877340843,test
+sample_456,simple_audio_data/audio/sample_456.wav,A grand piano playing gorgeous tune,music,3.634702847595485,test
+sample_457,simple_audio_data/audio/sample_457.wav,A hound woofing in the background,animal,4.344949545068042,test
+sample_458,simple_audio_data/audio/sample_458.wav,A canine yelping in the far away,animal,2.1791712001933643,test
+sample_459,simple_audio_data/audio/sample_459.wav,A motorcar engine commencing,vehicle,2.6791570280542185,test
+sample_460,simple_audio_data/audio/sample_460.wav,A piano executing beautiful music,music,3.911913681502072,test
+sample_461,simple_audio_data/audio/sample_461.wav,A person presenting an engaging presentation,speech,3.197753875966118,test
+sample_462,simple_audio_data/audio/sample_462.wav,A automobile machine beginning,vehicle,4.147896807409177,test
+sample_463,simple_audio_data/audio/sample_463.wav,A vehicle motor starting,vehicle,4.915267099590222,test
+sample_464,simple_audio_data/audio/sample_464.wav,A speaker offering an captivating lecture,speech,4.353859333840385,test
+sample_465,simple_audio_data/audio/sample_465.wav,A individual delivering an fascinating speech,speech,2.2069412561015254,test
+sample_466,simple_audio_data/audio/sample_466.wav,Mild shower falling on leaves,nature,4.257518387506902,test
+sample_467,simple_audio_data/audio/sample_467.wav,A car engine igniting,vehicle,2.9440933275743078,test
+sample_468,simple_audio_data/audio/sample_468.wav,A human giving an interesting talk,speech,2.236913049988812,test
+sample_469,simple_audio_data/audio/sample_469.wav,Gentle rain pattering on leaves,nature,2.55023898292786,test
+sample_470,simple_audio_data/audio/sample_470.wav,Soft rainfall dropping on leaves,nature,2.691165525204322,test
+sample_471,simple_audio_data/audio/sample_471.wav,A motorcar machine commencing,vehicle,3.568189685974866,test
+sample_472,simple_audio_data/audio/sample_472.wav,A instrument rendering stunning harmony,music,2.0357874861605176,test
+sample_473,simple_audio_data/audio/sample_473.wav,A automobile motor beginning,vehicle,2.211965211747418,test
+sample_474,simple_audio_data/audio/sample_474.wav,A vehicle engine starting,vehicle,3.700694651161737,test
+sample_475,simple_audio_data/audio/sample_475.wav,A dog barking in the distance,animal,3.3015300956470286,test
+sample_476,simple_audio_data/audio/sample_476.wav,A pooch howling in the remote,animal,4.977954319224558,test
+sample_477,simple_audio_data/audio/sample_477.wav,A person presenting an engaging presentation,speech,2.11145441436806,test
+sample_478,simple_audio_data/audio/sample_478.wav,A hound woofing in the background,animal,4.919450835011199,test
+sample_479,simple_audio_data/audio/sample_479.wav,A keyboard performing lovely melody,music,4.082629259110889,test
+sample_480,simple_audio_data/audio/sample_480.wav,A car machine igniting,vehicle,4.406330433427397,test
+sample_481,simple_audio_data/audio/sample_481.wav,Light drizzle descending on leaves,nature,3.001598480878529,test
+sample_482,simple_audio_data/audio/sample_482.wav,A grand piano playing gorgeous tune,music,4.116210543381546,test
+sample_483,simple_audio_data/audio/sample_483.wav,A speaker offering an captivating lecture,speech,2.011371554937436,test
+sample_484,simple_audio_data/audio/sample_484.wav,A motorcar motor commencing,vehicle,2.592892624857368,test
+sample_485,simple_audio_data/audio/sample_485.wav,A canine yelping in the far away,animal,2.4812234024168083,test
+sample_486,simple_audio_data/audio/sample_486.wav,A individual delivering an fascinating speech,speech,2.6768485190946745,test
+sample_487,simple_audio_data/audio/sample_487.wav,A automobile engine beginning,vehicle,2.472655155728548,test
+sample_488,simple_audio_data/audio/sample_488.wav,A piano executing beautiful music,music,3.737119230486023,test
+sample_489,simple_audio_data/audio/sample_489.wav,A human giving an interesting talk,speech,2.670287711080204,test
+sample_490,simple_audio_data/audio/sample_490.wav,A instrument rendering stunning harmony,music,4.421068349665858,test
+sample_491,simple_audio_data/audio/sample_491.wav,Mild shower falling on leaves,nature,2.952619257717551,test
+sample_492,simple_audio_data/audio/sample_492.wav,A dog barking in the distance,animal,2.4485420416144708,test
+sample_493,simple_audio_data/audio/sample_493.wav,A keyboard performing lovely melody,music,2.7214711390303807,test
+sample_494,simple_audio_data/audio/sample_494.wav,A pooch howling in the remote,animal,2.160682515760113,test
+sample_495,simple_audio_data/audio/sample_495.wav,A person presenting an engaging presentation,speech,2.6264275577781606,test
+sample_496,simple_audio_data/audio/sample_496.wav,A hound woofing in the background,animal,2.155036611046846,test
+sample_497,simple_audio_data/audio/sample_497.wav,Gentle rain pattering on leaves,nature,3.759540001380095,test
+sample_498,simple_audio_data/audio/sample_498.wav,A grand piano playing gorgeous tune,music,3.4022249179854342,test
+sample_499,simple_audio_data/audio/sample_499.wav,A speaker offering an captivating lecture,speech,2.9251030093968784,test
